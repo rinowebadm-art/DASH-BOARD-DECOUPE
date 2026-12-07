@@ -864,7 +864,7 @@
     <p class="note" role="status"></p>    
     <div class="scroll">      
     <table>        
-    <thead><tr><th>Trigramme</th><th>Agent</th><th>Site</th><th>Volume découpé</th></tr></thead>        
+    <thead><tr>  <th scope="col">Trigramme</th>  <th scope="col">Agent</th>  <th scope="col">Site</th>  <th scope="col">Volume découpé</th>  <th scope="col">Jours de production</th>  <th scope="col">Découpes/h estimées</th>  <th scope="col">Écart à 55/h</th></tr></thead>        
     <tbody></tbody>      
     </table>    
     </div>`;  onglet.append(bloc);  
@@ -882,21 +882,37 @@ const choix = selecteur?.selectedOptions?.[0];
 const site = normaliser(choix?.textContent);    
 const filtrerSite = !!site && !/^(tous|tout|all)\b/.test(site);    
 const totaux = new Map();    
-for (const ligne of lignes) {      
-if (debut && ligne.date < debut) 
-continue;      if (fin && ligne.date > fin) 
-continue;      if (filtrerSite && normaliser(ligne.site) !== site &&          normaliser(ligne.site) !== normaliser(choix.value)) 
-continue;      const cle = `${ligne.agent}|${ligne.site}`;      
-if (!totaux.has(cle)) {        totaux.set(cle, {          agent: ligne.agent,          nomComplet: [ligne.nom, ligne.prenoms].filter(Boolean).join(' '),          site: ligne.site,          volume: 0        });      }      totaux.get(cle).volume += ligne.volume;    }    
+for (const ligne of lignes) {
+  if (!ligne || !dateISO(ligne.date) || !Number.isFinite(ligne.volume)) continue;
+  if (debut && ligne.date < debut) continue;
+  if (fin && ligne.date > fin) continue;
+  const siteLigne = normaliser(ligne.site);
+  if (filtrerSite && siteLigne !== site && siteLigne !== normaliser(choix.value)) continue;
+  const agent = String(ligne.agent ?? '').trim().toUpperCase();
+  if (!agent || !siteLigne) continue;
+  const cle = `${agent}|${siteLigne}`;
+  if (!totaux.has(cle)) {
+    totaux.set(cle, {
+      agent,
+      nomComplet: [ligne.nom, ligne.prenoms].filter(Boolean).join(' '),
+      site: ligne.site.trim(),
+      volume: 0,
+      jours: new Set()
+    });
+  }
+  const cumul = totaux.get(cle);
+  cumul.volume += ligne.volume;
+  cumul.jours.add(ligne.date);
+}
 const resultats = [...totaux.values()].sort((a, b) =>      b.volume - a.volume || a.agent.localeCompare(b.agent));    corps.replaceChildren();    
 for (const ligne of resultats) {      const tr = document.createElement('tr');      
 const agent = document.createElement('th');      agent.scope = 'row';      agent.textContent = ligne.agent;      tr.append(agent);      
-for (const valeur of [ligne.nomComplet || 'Non renseigné', ligne.site, nombre.format(ligne.volume)]) {       
+const heuresEstimees = ligne.jours.size * 8;const productivite = ligne.volume / heuresEstimees;const formatHoraire = new Intl.NumberFormat('fr-FR', {  maximumFractionDigits: 1});const formatEcart = new Intl.NumberFormat('fr-FR', {  maximumFractionDigits: 1,  signDisplay: 'exceptZero'});for (const valeur of [  ligne.nomComplet || 'Non renseigné',  ligne.site,  nombre.format(ligne.volume),  nombre.format(ligne.jours.size),  formatHoraire.format(productivite),  formatEcart.format(productivite - 55)]) {      
 const td = document.createElement('td');        
 td.textContent = valeur;        
 tr.append(td);      }      
 corps.append(tr);    }    
-statut.textContent = resultats.length      ? 'Volumes cumulés selon la période et le site sélectionnés.'      : 'Aucun volume par agent pour ces filtres.';  }  
+statut.textContent = resultats.length      ? 'Productivité estimée = volume découpé ÷ (jours distincts renseignés × 8 h). Objectif : 55 découpes/h, soit 440 par jour.'      : 'Aucun volume par agent pour ces filtres.';  }  
 async function actualiserAgents() {    
 const numero = ++chargement;    statut.textContent = 'Chargement des volumes par agent…';    try {      
 const reponse = await fetch('./data.json', { cache: 'no-store' });      
@@ -910,7 +926,8 @@ return;      }      lignes = donnees.productionParAgent;      afficher();    } c
 if (numero !== chargement) return;      lignes = null;      corps.replaceChildren();      
 statut.textContent = 'Impossible de charger le détail par agent.';    }  }  
     document.getElementById('content')?.addEventListener('change', afficher);  
-    document.querySelector('[data-page="agents"]')?.addEventListener('click', actualiserAgents);  
+    document.getElementById('reset')?.addEventListener('click', afficher);    
+    document.querySelector('[data-page="agents"]')?.addEventListener('click', actualiserAgents);
     document.getElementById('refresh')?.addEventListener('click', actualiserAgents);  
     actualiserAgents();})();</script>
 </body>
