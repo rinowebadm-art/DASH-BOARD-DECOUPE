@@ -1160,10 +1160,36 @@ const dates = fiches.get(cle).dates;
 if (!dates.has(r.date)) dates.set(r.date, { volume: 0, heures: undefined });        return dates.get(r.date);      }      
 for (const r of production) {        if (selection(r) && Number.isFinite(r.volume)) jour(r).volume += r.volume;      }      
 for (const r of heures) {        if (!selection(r)) continue;        const ligne = jour(r);        ligne.heures = ligne.heures === undefined && Number.isFinite(r.heures) &&          r.heures >= 0 ? r.heures : null;      }      
-const lignes = [...fiches.values()].map(fiche => {        let volume = 0;        let totalHeures = 0;        let incomplet = !heuresPubliees || !Array.isArray(source.productionParAgent);        
-for (const jour of fiche.dates.values()) {          volume += jour.volume;          if (Number.isFinite(jour.heures)) totalHeures += jour.heures;          
-if (jour.heures === null || (jour.volume !== 0 && !(jour.heures > 0))) {            incomplet = true;          }        }        
-return {          ...fiche,          volume,          heures: incomplet ? null : totalHeures,          cadence: !incomplet && totalHeures > 0 ? volume / totalHeures : null        };      }).sort((a, b) =>        (b.cadence ?? -Infinity) - (a.cadence ?? -Infinity) ||        b.volume - a.volume || ordre.compare(a.agent, b.agent)      );      
+const lignes = [...fiches.values()].map(fiche => {        let volume = 0;        
+        let totalHeures = 0;
+        let saisieValide = false;
+        const anomalies = [];
+        for (const [date, jour] of fiche.dates) {
+          volume += jour.volume;
+          if (Number.isFinite(jour.heures)) {
+            totalHeures += jour.heures;
+            saisieValide = true;
+          }
+          let motif = '';
+          if (jour.heures === null) {
+            motif = 'saisie invalide ou doublon';
+          } else if (jour.volume !== 0 && jour.heures === undefined) {
+            motif = 'aucune heure trouvée pour ce jour, ce trigramme et ce site';
+          } else if (jour.volume !== 0 && jour.heures === 0) {
+            motif = '0 h saisie malgré un volume découpé';
+          }
+          if (motif) anomalies.push(`${date} : ${motif}`);
+        }
+        const incomplet = !heuresPubliees ||
+          !Array.isArray(source.productionParAgent) || anomalies.length > 0;
+        return {
+          ...fiche,
+          volume,
+          anomalies: anomalies.sort(),
+          heures: saisieValide ? totalHeures : null,
+          cadence: !incomplet && totalHeures > 0 ? volume / totalHeures : null
+        };
+}).sort((a, b) =>        (b.cadence ?? -Infinity) - (a.cadence ?? -Infinity) ||        b.volume - a.volume || ordre.compare(a.agent, b.agent)      );      
 const meilleurs = lignes.filter(r => r.cadence !== null).slice(0, 5);      classement.hidden = !meilleurs.length;      classement.replaceChildren(        
 texte('h3', 'Meilleures atteintes'),        texte('p', 'Sur les heures réelles · le repère marque l’objectif.', 'note')      );      
 const echelle = Math.max(1.15, ...meilleurs.map(r => r.cadence / objectif));      for (const r of meilleurs) {        
@@ -1175,7 +1201,14 @@ texte('strong', `${r.agent} · ${r.site}`),          piste,          texte('stro
 for (const r of lignes) {        const tr = corps.insertRow();        const entete = texte('th', r.agent);        entete.scope = 'row';        tr.append(entete);        
 for (const valeur of [          r.nom, r.site, afficherValeur(r.volume),          afficherValeur(r.heures, decimal),          
 afficherValeur(r.cadence, decimal),          r.cadence === null ? '—' : ecart.format(r.cadence - objectif)        ]) {          tr.insertCell().textContent = valeur;        }        
-const cellule = tr.insertCell();        if (r.cadence === null) {          cellule.textContent = '—';        } else {          
+if (heuresPubliees && r.anomalies.length) {          const celluleHeures = tr.cells[4];          
+const detail = document.createElement('details');          
+const libelle = r.heures === null            ? 'Aucune heure valide'            : `${decimal.format(r.heures)} h · partiel`;          detail.append(texte('summary', libelle));          
+const liste = document.createElement('ul');          
+for (const anomalie of r.anomalies) {            liste.append(texte('li', anomalie, 'note'));          }          detail.append(liste);          celluleHeures.replaceChildren(detail);        }        
+const cellule = tr.insertCell();        
+if (r.cadence === null) {   
+  cellule.textContent = '—';        } else {          
 const classe = r.cadence >= objectif ? 'atteint' : 'sous-objectif';          cellule.append(texte('span', atteinte.format(r.cadence / objectif), `agent-badge ${classe}`));        }      }      
 if (!lignes.length) ligneVide(corps, 8, 'Aucune donnée par agent pour ces filtres.');      
 statut.textContent = heuresPubliees        ? 'Volume total ÷ heures réelles saisies. Objectif : 55 découpes/h. Une heure manquante ou incohérente empêche le calcul si du volume a été enregistré.'        : 'Les heures réelles ne sont pas encore publiées dans data.json.';    }    
