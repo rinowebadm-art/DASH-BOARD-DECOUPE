@@ -294,22 +294,56 @@
       margin: 0 0 14px;
     }
     #agents h2, #quality h2 { color: #164453; font-size: 20px; margin-bottom: 6px; }
+   #qualityKpis {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
     #qualityKpis .kpi {
       display: grid;
-      justify-items: center;
-      align-content: center;
-      gap: 6px;
-      min-height: 125px;
-      padding: 15px;
+      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-areas: "label rate" "count rate" "meta meta";
+      align-items: center;
+      gap: 6px 16px;
+      padding: 16px 20px;
       border: 1px solid #fff;
-      border-radius: 20px;
-      text-align: center;
-      font-weight: 700;
+      border-radius: 18px;
+      text-align: left;
     }
     #qualityKpis .kpi:first-child { background: #fae7cc; color: #794813; }
     #qualityKpis .kpi:nth-child(2) { background: #e1e7fa; color: #34416e; }
-    #qualityKpis .kpi strong { font-size: clamp(30px, 4vw, 50px); margin: 0; }
-    #qualityKpis .note { background: #ffffffab; padding: 3px 11px; border-radius: 99px; }
+    #qualityKpis .kpi > span:first-child {
+      grid-area: label;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    #qualityKpis .kpi > strong {
+      grid-area: count;
+      margin: 0;
+      font-size: clamp(30px, 3vw, 46px);
+    }
+    #qualityKpis .quality-rate {
+      grid-area: rate;
+      padding-left: 16px;
+      border-left: 1px solid currentColor;
+      text-align: right;
+    }
+    #qualityKpis .quality-rate span { font-size: 12px; font-weight: 700; }
+    #qualityKpis .quality-rate strong {
+      margin: 4px 0 0;
+      font-size: clamp(24px, 2.3vw, 38px);
+      white-space: nowrap;
+    }
+    #qualityKpis .kpi > .note {
+      grid-area: meta;
+      margin-top: 4px;
+      padding-top: 8px;
+      border-top: 1px solid #19294126;
+      color: #354f62;
+    }
+    @media (max-width: 640px) {
+      #qualityKpis { grid-template-columns: 1fr; }
+      #qualityKpis .kpi { padding: 14px 16px; }
+    }
     #agents .scroll, #quality .scroll {
       max-height: 440px;
       overflow: auto;
@@ -829,7 +863,7 @@
         source.production.filter(ligne => dansPeriode(ligne.date)),
         'volume'
       );
-for (const [type, nombre, date] of [        ['RC', rc.length, 'date de découpe'],        ['RI', ri.length, 'date de lecture']      ]) {        const taux = traiteGlobal > 0 ? pf.format(nombre / traiteGlobal) : '—';        carte(el('qualityKpis'), `Signalements ${type}`, nombre, {          classe: 'qual',          detail: `Taux NQ ${type} : ${taux} · ${afficherValeur(traiteGlobal)} traités · ${date}`        });      }      
+const cartesQualite = el('qualityKpis');      const volumeAffiche = Number.isFinite(traiteGlobal)        ? `Volume traité : ${nf.format(traiteGlobal)}`        : 'Volume traité non disponible';      for (const [type, nombre, reference] of [        ['RC', rc.length, 'Par date de découpe'],        ['RI', ri.length, 'Par date de lecture']      ]) {        const taux = traiteGlobal > 0 ? pf.format(nombre / traiteGlobal) : '—';        carte(cartesQualite, `Signalements ${type}`, nombre, { classe: 'qual' });        const blocTaux = texte('div', '', 'quality-rate');        blocTaux.append(texte('span', `Taux NQ ${type}`), texte('strong', taux));        cartesQualite.lastElementChild.append(          blocTaux,          texte('span', `${reference} · ${volumeAffiche}`, 'note')        );      }
       const corps = el('qualityAgentRows');
       corps.replaceChildren();
       if (![source.productionParAgent, source.rcDetail, source.riDetail].every(Array.isArray)) {
