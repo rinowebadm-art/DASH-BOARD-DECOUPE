@@ -576,10 +576,16 @@
       <div class="panel">        
         <div class="section-head">          
           <h2>Non-qualité par trigramme</h2>          
-          <p class="note">Nb NQ = RC + RI, sans dédoublonnage. Taux NQ = Nb NQ ÷ volume traité sur la période sélectionnée.</p>        </div>        
+          <p class="note">Nb NQ = RC + RI, sans dédoublonnage. Chaque taux (RC ou RI) est calculé en divisant le nombre de signalements du type concerné par le volume traité de l’agent sur la période sélectionnée.</p>        </div>        
         <div class="scroll">          <table>            <thead><tr>              <th scope="col">Trigramme</th>              <th scope="col">Agent</th>              
           <th scope="col">RC</th>              <th scope="col">RI</th>              <th scope="col">Nb NQ</th>              <th scope="col">Traité</th>              
-          <th scope="col">Taux NQ</th>            </tr></thead>            <tbody id="qualityAgentRows"></tbody>          </table>        </div>      </div>
+          <th scope="col">Taux NQ RC</th>
+          <th scope="col">Taux NQ RI</th>
+        </tr></thead>            
+          <tbody id="qualityAgentRows"></tbody>          
+        </table>        
+        </div>      
+      </div>
     </section>
   </main>
   <script>
@@ -801,19 +807,11 @@
         source.production.filter(ligne => dansPeriode(ligne.date)),
         'volume'
       );
-      const nqGlobal = rc.length + ri.length;
-      carte(el('qualityKpis'), 'Taux de non-qualité global',
-        traiteGlobal > 0 ? nqGlobal / traiteGlobal : null, {
-          classe: 'qual',
-          format: pf,
-          detail: nf.format(nqGlobal) + ' NQ ÷ ' +
-            afficherValeur(traiteGlobal) + ' traités · tous sites'
-        }
-      );
+      for (const [type, nombre] of [['RC', rc.length], ['RI', ri.length]]) {        carte(el('qualityKpis'), `Taux NQ ${type} global`,          traiteGlobal > 0 ? nombre / traiteGlobal : null, {            classe: 'qual',            format: pf,            detail: nf.format(nombre) + ' ' + type + ' ÷ ' +              afficherValeur(traiteGlobal) + ' traités · tous sites'          }        );      }
       const corps = el('qualityAgentRows');
       corps.replaceChildren();
       if (![source.productionParAgent, source.rcDetail, source.riDetail].every(Array.isArray)) {
-        ligneVide(corps, 7, 'Le détail qualité par trigramme n’a pas encore été publié.');
+        ligneVide(corps, 8, 'Le détail qualité par trigramme n’a pas encore été publié.');
         return;
       }
       const agents = new Map();
@@ -853,12 +851,13 @@
           nf.format(agent.ri),
           nf.format(nq),
           agent.trigramme ? nf.format(agent.traite) : '—',
-          agent.trigramme && agent.traite > 0 ? pf.format(nq / agent.traite) : '—'
+          agent.trigramme && agent.traite > 0 ? pf.format(agent.rc / agent.traite) : '—',          
+          agent.trigramme && agent.traite > 0 ? pf.format(agent.ri / agent.traite) : '—'
         ]) {
           ligne.insertCell().textContent = valeur;
         }
       }
-      if (!agents.size) ligneVide(corps, 7, 'Aucune donnée sur cette période.');
+      if (!agents.size) ligneVide(corps, 8, 'Aucune donnée sur cette période.');
     }
     function afficherDonutRI(familles, total) {
       const couleurs = ['#155c91', '#a53456', '#16746a', '#505f76'];
