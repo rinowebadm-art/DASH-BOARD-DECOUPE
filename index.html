@@ -1171,8 +1171,10 @@ if (!motifs.has(cle)) {          motifs.set(cle, { libelle, total: 0, agents: ne
 <th scope="col">Volume découpé</th>            <th scope="col">Heures réelles de découpe</th>            <th scope="col">Découpes/h réelles</th>            <th scope="col">Écart à 55/h</th>            
 <th scope="col" aria-sort="descending">Atteinte</th>          </tr></thead>          <tbody></tbody>        </table>      </div>`;    onglet.append(bloc);    
                   const statut = bloc.querySelector('[role="status"]');    const classement = bloc.querySelector('.agent-ranking');    
-                  const corps = bloc.querySelector('tbody');    const objectif = 55;    const decimal = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 2 });    
-                  const ecart = new Intl.NumberFormat('fr-FR', {      maximumFractionDigits: 2, signDisplay: 'exceptZero'    });    const atteinte = new Intl.NumberFormat('fr-FR', {      style: 'percent', maximumFractionDigits: 2    });    
+                  const corps = bloc.querySelector('tbody');    const objectif = 55;    
+                  const decimal = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 2 });const cadenceTableau = new Intl.NumberFormat('fr-FR', {  minimumFractionDigits: 2, maximumFractionDigits: 2});
+                  const atteinteTableau = new Intl.NumberFormat('fr-FR', {  style: 'percent', minimumFractionDigits: 2, maximumFractionDigits: 2});
+                  const ecart = new Intl.NumberFormat('fr-FR', {      minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: 'exceptZero'    });    const atteinte = new Intl.NumberFormat('fr-FR', {      style: 'percent', maximumFractionDigits: 2    });    
                   function afficher() {      if (!source || onglet.hidden) return;      const debut = el('start').value;      const fin = el('end').value;      const site = el('site').value;      
 const production = Array.isArray(source.productionParAgent) ? source.productionParAgent : [];      const heuresPubliees = Array.isArray(source.heuresParAgent);      
 const heures = heuresPubliees ? source.heuresParAgent : [];      const selection = r => r && dateISO(r.date) && r.date >= debut && r.date <= fin &&        
@@ -1216,12 +1218,14 @@ const repere = texte('i', '');        repere.style.left = `${100 / echelle}%`;  
 texte('strong', `${r.agent} · ${r.site}`),          piste,          texte('strong', atteinte.format(taux))        );        classement.append(rang);      }      corps.replaceChildren();      
 for (const r of lignes) {        const tr = corps.insertRow();        const entete = texte('th', r.agent);        entete.scope = 'row';        tr.append(entete);        
 for (const valeur of [          r.nom, r.site, afficherValeur(r.volume),          afficherValeur(r.heures, decimal),          
-afficherValeur(r.cadence, decimal),          r.cadence === null ? '—' : ecart.format(r.cadence - objectif)        ]) {          tr.insertCell().textContent = valeur;        }        
+afficherValeur(r.cadence, cadenceTableau),          r.cadence === null ? '—' : ecart.format(r.cadence - objectif)        ]) {          tr.insertCell().textContent = valeur;        }        
 if (heuresPubliees && r.jourSansHeures) {          const celluleHeures = tr.cells[4];          celluleHeures.textContent = r.heures === 0 ? '0 h · à vérifier' : 'Heures à vérifier';          celluleHeures.style.color = '#a61b1b';          celluleHeures.style.backgroundColor = '#fde8e8';          celluleHeures.style.fontWeight = '700';          celluleHeures.title = r.anomalies.join('\n');          tr.cells[5].textContent = '';        }   
 const cellule = tr.insertCell();        
 if (r.cadence === null) {   
   cellule.textContent = '—';        } else {          
-const classe = r.cadence >= objectif ? 'atteint' : 'sous-objectif';          cellule.append(texte('span', atteinte.format(r.cadence / objectif), `agent-badge ${classe}`));        }      }      
+const classe = r.cadence >= objectif ? 'atteint' : 'sous-objectif';          
+  cellule.append(texte('span', atteinteTableau.format(r.cadence / objectif), `agent-badge ${classe}`));
+}      }      
 if (!lignes.length) ligneVide(corps, 8, 'Aucune donnée par agent pour ces filtres.');      
 statut.textContent = heuresPubliees        ? 'Tous les actes de la période ÷ total des heures réelles saisies. Objectif : 55 découpes/h. Sur une journée, des actes sans heures valides sont signalés en rouge.'        : 'Les heures réelles ne sont pas encore publiées dans data.json.';
 }    el('content').addEventListener('change', afficher);    document.querySelector('[data-page="agents"]').addEventListener('click', afficher);  })();
