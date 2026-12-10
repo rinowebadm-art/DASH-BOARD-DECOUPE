@@ -1,4 +1,9240 @@
 {
+  "heuresParAgent": [
+    {
+      "date": "2026-10-01",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 3
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-03",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-03",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-03",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-03",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-03",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-03",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-03",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-03",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-03",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-03",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-03",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-03",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-03",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-03",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-04",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-04",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-04",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-04",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-04",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-04",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-04",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-04",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-10-04",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-04",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-04",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-04",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-04",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-04",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-01",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-02",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-03",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-03",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-03",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-03",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-03",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-04",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-04",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-04",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 3
+    },
+    {
+      "date": "2026-10-04",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-04",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 3
+    },
+    {
+      "date": "2026-10-04",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 3
+    },
+    {
+      "date": "2026-10-04",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-05",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 2
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-06",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-07",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 2
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-08",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 3
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-10",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-10",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-10",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-10",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-10",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-11",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-11",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-11",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-11",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 3
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-09",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-10",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-10-10",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 3
+    },
+    {
+      "date": "2026-10-10",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-10",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-10",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-10",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-10",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-10",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-10",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-10",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-10",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-10",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-10",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-10",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-11",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-11",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-11",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-11",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-10-11",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-11",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-11",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-11",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-11",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-11",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-11",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-11",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-11",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-11",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 3
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 3
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 3
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-12",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-13",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-14",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-15",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-16",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-17",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-17",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-17",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 3
+    },
+    {
+      "date": "2026-10-17",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-17",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 3
+    },
+    {
+      "date": "2026-10-17",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-17",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-18",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-18",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-18",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-18",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-18",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-18",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-17",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-17",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-10-17",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-17",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-17",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-17",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-10-17",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-17",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-10-17",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-17",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-17",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-17",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-17",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-17",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 2
+    },
+    {
+      "date": "2026-10-18",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-18",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-18",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-10-18",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-18",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 1
+    },
+    {
+      "date": "2026-10-18",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-18",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-18",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-10-18",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-18",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-18",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-18",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-18",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-18",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 3
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 2
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-19",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 2
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-20",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-21",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 6.5
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-22",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 9.5
+    },
+    {
+      "date": "2026-10-24",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-24",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-24",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-24",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-24",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 2
+    },
+    {
+      "date": "2026-10-24",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-25",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-25",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-25",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-25",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 1
+    },
+    {
+      "date": "2026-10-25",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 3
+    },
+    {
+      "date": "2026-10-25",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-23",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-24",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-24",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-24",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-24",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-24",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-24",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-24",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-24",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-24",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-24",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-24",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-24",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-24",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-24",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-25",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-25",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 2
+    },
+    {
+      "date": "2026-10-25",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-25",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-25",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-25",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-25",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-25",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-25",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-25",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-25",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-25",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-25",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-25",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 1
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-26",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 3
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 3
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 3
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 3
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 3
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 3
+    },
+    {
+      "date": "2026-10-27",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-28",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-29",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 2
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-31",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-31",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-10-31",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-31",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-10-31",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 4
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-30",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-31",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-31",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-10-31",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-31",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-31",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-31",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-31",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-31",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-31",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-31",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-31",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-10-31",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-10-31",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-10-31",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-01",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-01",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-01",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-01",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-01",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-01",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-01",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-01",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-01",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-01",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-01",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-01",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-01",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-01",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-01",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-01",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-01",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-01",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-02",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8.5
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 9.5
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 3
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-03",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-04",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-05",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 10
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-07",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-07",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-07",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-07",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-07",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-08",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-08",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-08",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-06",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-07",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-07",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-07",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-07",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-07",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-07",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-07",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-07",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-07",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-07",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-07",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-07",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-07",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-07",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-08",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-08",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-08",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-08",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-08",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-08",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-08",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-08",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-08",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-08",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-08",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-08",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-08",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-08",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-09",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-10",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-11",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 3
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-12",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 3
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-13",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-14",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-14",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-14",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-14",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-14",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-15",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-15",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-15",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-14",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-14",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-14",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-14",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-14",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-14",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-14",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-14",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-14",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-14",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-14",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-14",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-14",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-14",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-15",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-15",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 3
+    },
+    {
+      "date": "2026-11-15",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 1
+    },
+    {
+      "date": "2026-11-15",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-15",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-15",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-15",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-15",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-15",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-15",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-15",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-15",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-15",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-15",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 3
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-21",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-21",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-21",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-21",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-21",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-21",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-11-21",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-21",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-21",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-21",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-21",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-21",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-21",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-21",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 3
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 5.5
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-16",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-17",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-18",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-19",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-20",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-21",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-21",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-21",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-21",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-21",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 2
+    },
+    {
+      "date": "2026-11-21",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-21",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 3
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 3
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "DED",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "DED",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "DED",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 6
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "DED",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "DED",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "DBN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "DAE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 2
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "DED",
+      "site": "Diégo",
+      "heures": 2
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "DLC",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "DEA",
+      "site": "Diégo",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "DDB",
+      "site": "Diégo",
+      "heures": 4
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 2
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 3
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 10
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "XYL",
+      "site": "Tana",
+      "heures": 9
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "XYV",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "XZC",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "DFA",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "XCD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "XCE",
+      "site": "Tana",
+      "heures": 5
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "XCC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "XXK",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "XYF",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "XCG",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "XBE",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "XBC",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "XBB",
+      "site": "Tana",
+      "heures": 0
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "XBD",
+      "site": "Tana",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "DDA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "DDD",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "DBI",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "DGB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "DHA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "DKA",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "DCE",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "XXN",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "XXB",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "DED",
+      "site": "Diégo",
+      "heures": 7
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "DBO",
+      "site": "Diégo",
+      "heures": 8
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "DGE",
+      "site": "Diégo",
+      "heures": 8.5
+    }
+  ],
   "productionParAgent": [
     {
       "date": "2026-11-01",
@@ -15235,5 +24471,5 @@
       "recenses": 24
     }
   ],
-  "ts": 1796891014834
+  "ts": 1796891744914
 }
