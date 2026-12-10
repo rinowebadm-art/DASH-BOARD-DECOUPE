@@ -879,15 +879,14 @@ if (!motifs.has(cle)) {          motifs.set(cle, { libelle, total: 0, agents: ne
       const prevu = total(flux, 'prevu');
       const recu = total(flux, 'recu');
       const realise = total(decoupe, 'volume');
-      const comparables = flux.filter(r => Number.isFinite(r.prevu) && r.prevu > 0 && Number.isFinite(r.recu));
-      const qp = comparables.length ? total(comparables, 'recu') / total(comparables, 'prevu') : null;
+      const qp = Number.isFinite(recu) && Number.isFinite(prevu) && prevu > 0        ? recu / prevu        : null;
       const libelle = site ? 'Découpé · ' + site : 'Découpé global';
       const cartes = el('flowKpis');
       cartes.replaceChildren();
       carte(cartes, 'Prévu global', prevu);
       carte(cartes, 'Reçu global', recu);
       carte(cartes, libelle, realise, { classe: 'prod' });
-      carte(cartes, 'QP globale', qp, { format: pf, detail: 'Reçu ÷ prévu sur les jours comparables' });
+      carte(cartes, 'QP globale', qp, {        format: pf,        detail: 'Reçu total ÷ prévu total sur la période sélectionnée'      });
       const qualiteAccueil = el('overviewQuality');
       qualiteAccueil.replaceChildren();
       for (const [type, dates, detail] of [
