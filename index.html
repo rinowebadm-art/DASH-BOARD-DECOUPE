@@ -1139,118 +1139,47 @@ if (!motifs.has(cle)) {          motifs.set(cle, { libelle, total: 0, agents: ne
     });
     window.addEventListener('DOMContentLoaded', charger);
   </script>
-<script>
-  (() => {  
-    const onglet = document.getElementById('agents');  
-    if (!onglet) return;  
-    const bloc = document.createElement('section');  
-    bloc.className = 'panel detail-agents';  
-    bloc.innerHTML = `    
-    <h2>Volumes par agent</h2>    
-    <p class="note" role="status"></p>    
-    <div class="scroll">      
-    <table>        
-    <thead><tr>  <th scope="col">Trigramme</th>  <th scope="col">Agent</th>  <th scope="col">Site</th>  <th scope="col">Volume découpé</th>  <th scope="col">Jours de production</th>  <th scope="col">Découpes/h estimées</th>  <th scope="col">Écart à 55/h</th>  <th scope="col" aria-sort="descending">Atteinte estimée</th></tr></thead>        
-    <tbody></tbody>      
-    </table>    
-    </div>`;  onglet.append(bloc);  
-    const statut = bloc.querySelector('[role="status"]');  
-    const corps = bloc.querySelector('tbody');  
-    const nombre = new Intl.NumberFormat('fr-FR');  
-    const normaliser = texte => String(texte ?? '').trim().normalize('NFD')    
-      .replace(/[\u0300-\u036f]/g, '').toLowerCase();  
-    function champ(libelle) {    return [...document.querySelectorAll('#content label')]      
-      .find(label => normaliser(label.textContent).startsWith(libelle))      ?.control;  }  let lignes = null;  let chargement = 0;  
-function afficher() {    if (lignes === null) return;    const debut = champ('du')?.value || '';    
-const fin = champ('au')?.value || '';    
-const selecteur = champ('site');    
-const choix = selecteur?.selectedOptions?.[0];    
-const site = normaliser(choix?.textContent);    
-const filtrerSite = !!site && !/^(tous|tout|all)\b/.test(site);    
-const totaux = new Map();    
-for (const ligne of lignes) {
-  if (!ligne || !dateISO(ligne.date) || !Number.isFinite(ligne.volume)) continue;
-  if (debut && ligne.date < debut) continue;
-  if (fin && ligne.date > fin) continue;
-  const siteLigne = normaliser(ligne.site);
-  if (filtrerSite && siteLigne !== site && siteLigne !== normaliser(choix.value)) continue;
-  const agent = String(ligne.agent ?? '').trim().toUpperCase();
-  if (!agent || !siteLigne) continue;
-  const cle = `${agent}|${siteLigne}`;
-  if (!totaux.has(cle)) {
-    totaux.set(cle, {
-      agent,
-      nomComplet: [ligne.nom, ligne.prenoms].filter(Boolean).join(' '),
-      site: ligne.site.trim(),
-      volume: 0,
-      jours: new Set()
-    });
-  }
-  const cumul = totaux.get(cle);
-  cumul.volume += ligne.volume;
-  cumul.jours.add(ligne.date);
-}
-const objectif = 55;
-const cadence = ligne => ligne.volume / (ligne.jours.size * 8);
-const formatAtteinte = new Intl.NumberFormat('fr-FR', {
-  style: 'percent', maximumFractionDigits: 0
-});
-const resultats = [...totaux.values()].sort((a, b) =>
-  cadence(b) - cadence(a) || b.volume - a.volume || ordre.compare(a.agent, b.agent)
-);
-corps.replaceChildren();
-let classement = bloc.querySelector('.agent-ranking');
-if (!classement) {
-  classement = texte('section', '', 'agent-ranking');
-  statut.after(classement);
-}
-classement.hidden = !resultats.length;
-classement.replaceChildren(
-  texte('h3', 'Meilleures atteintes'),
-  texte('p', 'Classement de la sélection · le repère marque l’objectif.', 'note')
-);
-const echelle = Math.max(1.15, ...resultats.slice(0, 5).map(ligne => cadence(ligne) / objectif));
-for (const ligne of resultats.slice(0, 5)) {
-  const taux = cadence(ligne) / objectif;
-  const rang = texte('div', '', 'agent-ranking-row');
-  const piste = texte('div', '', 'agent-ranking-track');
-  piste.setAttribute('aria-hidden', 'true');
-  const barre = texte('span', '', taux >= 1 ? 'atteint' : 'sous-objectif');
-  barre.style.width = `${Math.max(0, taux) / echelle * 100}%`;
-  const repere = texte('i', '');
-  repere.style.left = `${100 / echelle}%`;
-  piste.append(barre, repere);
-  rang.append(
-    texte('strong', `${ligne.agent} · ${ligne.site}`),
-    piste,
-    texte('strong', formatAtteinte.format(taux))
-  );
-  classement.append(rang);
-}    
-for (const ligne of resultats) {      const tr = document.createElement('tr');      
-const agent = document.createElement('th');      agent.scope = 'row';      agent.textContent = ligne.agent;      tr.append(agent);      
-const heuresEstimees = ligne.jours.size * 8;const productivite = ligne.volume / heuresEstimees;const formatHoraire = new Intl.NumberFormat('fr-FR', {  maximumFractionDigits: 1});const formatEcart = new Intl.NumberFormat('fr-FR', {  maximumFractionDigits: 1,  signDisplay: 'exceptZero'});for (const valeur of [  ligne.nomComplet || 'Non renseigné',  ligne.site,  nombre.format(ligne.volume),  nombre.format(ligne.jours.size),  formatHoraire.format(productivite),  formatEcart.format(productivite - objectif), formatAtteinte.format(productivite / objectif)]) {      
-const td = document.createElement('td');        
-if (tr.cells.length === 7) {  const atteint = productivite >= objectif;  const badge = texte('span', valeur, `agent-badge ${atteint ? 'atteint' : 'sous-objectif'}`);  badge.setAttribute('aria-label', `${valeur} · ${atteint ? 'Objectif atteint' : 'Sous l’objectif'}`);  td.append(badge);} else {  td.textContent = valeur;}        
-tr.append(td);      }      
-corps.append(tr);    }    
-statut.textContent = resultats.length      ? 'Productivité estimée = volume découpé ÷ (jours distincts renseignés × 8 h). Objectif : 55 découpes/h, soit 440 par jour.'      : 'Aucun volume par agent pour ces filtres.';  }  
-async function actualiserAgents() {    
-const numero = ++chargement;    statut.textContent = 'Chargement des volumes par agent…';    try {      
-const reponse = await fetch('./data.json', { cache: 'no-store' });      
-if (!reponse.ok) throw new Error(`HTTP ${reponse.status}`);      
-const donnees = await reponse.json();      
-if (numero !== chargement) return;      
-if (!Array.isArray(donnees.productionParAgent)) {        lignes = null;        
-corps.replaceChildren();        
-statut.textContent = 'Le détail par agent n’a pas encore été publié.';        
-return;      }      lignes = donnees.productionParAgent;      afficher();    } catch (erreur) {      
-if (numero !== chargement) return;      lignes = null;      corps.replaceChildren();      
-statut.textContent = 'Impossible de charger le détail par agent.';    }  }  
-    document.getElementById('content')?.addEventListener('change', afficher);  
-    document.getElementById('reset')?.addEventListener('click', afficher);    
-    document.querySelector('[data-page="agents"]')?.addEventListener('click', actualiserAgents);
-    document.getElementById('refresh')?.addEventListener('click', actualiserAgents);  
-    actualiserAgents();})();</script>
+<script>  (() => {    const onglet = el('agents');    const bloc = document.createElement('section');    bloc.className = 'panel detail-agents';    bloc.innerHTML = `      
+<h2>Productivité par agent</h2>      
+<p class="note" role="status"></p>      
+<section class="agent-ranking" hidden></section>      <div class="scroll">        
+<table aria-label="Productivité réelle par découpeur">          <thead><tr>            <th scope="col">Trigramme</th>            <th scope="col">Agent</th>            <th scope="col">Site</th>            
+<th scope="col">Volume découpé</th>            <th scope="col">Heures réelles de découpe</th>            <th scope="col">Découpes/h réelles</th>            <th scope="col">Écart à 55/h</th>            
+<th scope="col" aria-sort="descending">Atteinte</th>          </tr></thead>          <tbody></tbody>        </table>      </div>`;    onglet.append(bloc);    
+                  const statut = bloc.querySelector('[role="status"]');    const classement = bloc.querySelector('.agent-ranking');    
+                  const corps = bloc.querySelector('tbody');    const objectif = 55;    const decimal = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 2 });    
+                  const ecart = new Intl.NumberFormat('fr-FR', {      maximumFractionDigits: 2, signDisplay: 'exceptZero'    });    const atteinte = new Intl.NumberFormat('fr-FR', {      style: 'percent', maximumFractionDigits: 2    });    
+                  function afficher() {      if (!source || onglet.hidden) return;      const debut = el('start').value;      const fin = el('end').value;      const site = el('site').value;      
+const production = Array.isArray(source.productionParAgent) ? source.productionParAgent : [];      const heuresPubliees = Array.isArray(source.heuresParAgent);      
+const heures = heuresPubliees ? source.heuresParAgent : [];      const selection = r => r && dateISO(r.date) && r.date >= debut && r.date <= fin &&        
+typeof r.agent === 'string' && r.agent && typeof r.site === 'string' &&        r.site && (!site || r.site === site);      const cleAgent = r => JSON.stringify([r.agent, r.site]);      
+const noms = new Map();      const fiches = new Map();      for (const r of production) {        if (!r) continue;        const nom = [r.nom, r.prenoms].filter(Boolean).join(' ').trim();        
+if (nom) noms.set(cleAgent(r), nom);      }      function jour(r) {        const cle = cleAgent(r);        
+if (!fiches.has(cle)) {          fiches.set(cle, {            agent: r.agent,            site: r.site,            nom: noms.get(cle) || '—',            dates: new Map()          });        }        
+const dates = fiches.get(cle).dates;        
+if (!dates.has(r.date)) dates.set(r.date, { volume: 0, heures: undefined });        return dates.get(r.date);      }      
+for (const r of production) {        if (selection(r) && Number.isFinite(r.volume)) jour(r).volume += r.volume;      }      
+for (const r of heures) {        if (!selection(r)) continue;        const ligne = jour(r);        ligne.heures = ligne.heures === undefined && Number.isFinite(r.heures) &&          r.heures >= 0 ? r.heures : null;      }      
+const lignes = [...fiches.values()].map(fiche => {        let volume = 0;        let totalHeures = 0;        let incomplet = !heuresPubliees || !Array.isArray(source.productionParAgent);        
+for (const jour of fiche.dates.values()) {          volume += jour.volume;          if (Number.isFinite(jour.heures)) totalHeures += jour.heures;          
+if (jour.heures === null || (jour.volume !== 0 && !(jour.heures > 0))) {            incomplet = true;          }        }        
+return {          ...fiche,          volume,          heures: incomplet ? null : totalHeures,          cadence: !incomplet && totalHeures > 0 ? volume / totalHeures : null        };      }).sort((a, b) =>        (b.cadence ?? -Infinity) - (a.cadence ?? -Infinity) ||        b.volume - a.volume || ordre.compare(a.agent, b.agent)      );      
+const meilleurs = lignes.filter(r => r.cadence !== null).slice(0, 5);      classement.hidden = !meilleurs.length;      classement.replaceChildren(        
+texte('h3', 'Meilleures atteintes'),        texte('p', 'Sur les heures réelles · le repère marque l’objectif.', 'note')      );      
+const echelle = Math.max(1.15, ...meilleurs.map(r => r.cadence / objectif));      for (const r of meilleurs) {        
+const taux = r.cadence / objectif;        const rang = texte('div', '', 'agent-ranking-row');        
+const piste = texte('div', '', 'agent-ranking-track');        piste.setAttribute('aria-hidden', 'true');        
+const barre = texte('span', '', taux >= 1 ? 'atteint' : 'sous-objectif');        barre.style.width = `${Math.max(0, taux) / echelle * 100}%`;        
+const repere = texte('i', '');        repere.style.left = `${100 / echelle}%`;        piste.append(barre, repere);        rang.append(          
+texte('strong', `${r.agent} · ${r.site}`),          piste,          texte('strong', atteinte.format(taux))        );        classement.append(rang);      }      corps.replaceChildren();      
+for (const r of lignes) {        const tr = corps.insertRow();        const entete = texte('th', r.agent);        entete.scope = 'row';        tr.append(entete);        
+for (const valeur of [          r.nom, r.site, afficherValeur(r.volume),          afficherValeur(r.heures, decimal),          
+afficherValeur(r.cadence, decimal),          r.cadence === null ? '—' : ecart.format(r.cadence - objectif)        ]) {          tr.insertCell().textContent = valeur;        }        
+const cellule = tr.insertCell();        if (r.cadence === null) {          cellule.textContent = '—';        } else {          
+const classe = r.cadence >= objectif ? 'atteint' : 'sous-objectif';          cellule.append(texte('span', atteinte.format(r.cadence / objectif), `agent-badge ${classe}`));        }      }      
+if (!lignes.length) ligneVide(corps, 8, 'Aucune donnée par agent pour ces filtres.');      
+statut.textContent = heuresPubliees        ? 'Volume total ÷ heures réelles saisies. Objectif : 55 découpes/h. Une heure manquante ou incohérente empêche le calcul si du volume a été enregistré.'        : 'Les heures réelles ne sont pas encore publiées dans data.json.';    }    
+el('content').addEventListener('change', afficher);    document.querySelector('[data-page="agents"]').addEventListener('click', afficher);  })();
+</script>
 </body>
 </html>
