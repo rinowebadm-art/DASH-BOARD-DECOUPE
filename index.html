@@ -335,6 +335,79 @@
   /* Découpeurs : cartes givrées, classement et badges */    #agents.panel,    #agents .detail-agents,    #agents .agent-ranking {      background: rgba(255, 255, 255, .62);      border: 1px solid rgba(255, 255, 255, .9);      border-radius: 18px;      box-shadow: 0 8px 22px #183a4c12;      backdrop-filter: blur(14px);    }    #agents > .scroll { margin-bottom: 16px; }    #agents .agent-ranking { margin: 14px 0; padding: 16px; }    #agents .agent-ranking h3 { margin: 0 0 4px; color: #173e5b; }    #agents .agent-ranking-row {      display: grid;      grid-template-columns: minmax(85px, 140px) minmax(0, 1fr) 52px;      align-items: center;      gap: 10px;      margin-top: 10px;      color: #173e5b;    }    #agents .agent-ranking-row > :last-child { text-align: right; }    #agents .agent-ranking-track {      position: relative;      height: 12px;      border-radius: 999px;      background: #e1ebf4;    }    #agents .agent-ranking-track span {      display: block;      height: 100%;      border-radius: inherit;      background: #218572;    }    #agents .agent-ranking-track .sous-objectif { background: #d78b36; }    #agents .agent-ranking-track i {      position: absolute;      inset-block: -3px;      border-left: 2px solid #173e5b;    }    #agents .detail-agents table { min-width: 820px; }    #agents .detail-agents th:nth-child(2),    #agents .detail-agents td:nth-child(2),    #agents .detail-agents th:nth-child(3),    #agents .detail-agents td:nth-child(3) { text-align: left; }    #agents .agent-badge {      display: inline-block;      padding: 4px 9px;      border-radius: 999px;      font-weight: 750;      white-space: nowrap;    }    #agents .agent-badge.atteint { background: #d8f3e9; color: #095a48; }    #agents .agent-badge.sous-objectif { background: #fff0da; color: #854712; }  
   /* Navigation et filtres — verre dépoli */    #content > nav,    #content > nav + .panel {      background: linear-gradient(135deg, #ffffffb8, #f4fbff69);      border: 1px solid #ffffffd9;      box-shadow: 0 6px 20px #173e5b0d;      -webkit-backdrop-filter: blur(14px);      backdrop-filter: blur(14px);    }    #content > nav {      width: fit-content;      max-width: 100%;      gap: 4px;      padding: 5px;      border-radius: 18px;    }    #content > nav button {      padding: 8px 16px;      border-radius: 14px;      background: transparent;      color: #284b63;    }    #content > nav button:hover { background: #ffffffb3; }    #content > nav button[aria-pressed="true"] {      background: linear-gradient(120deg, #245c85, #287b8b);      color: #fff;      box-shadow: 0 3px 8px #173e5b26;    }    #content > nav + .panel {      border-radius: 18px;      padding: 14px 16px;    }    #content .filters {      display: grid;      grid-template-columns: repeat(4, minmax(0, max-content)) max-content;      grid-template-columns: repeat(4, max-content) max-content;      gap: 10px 14px;    }    #content .filters label { color: #31566d; }    #content .filters :is(input, select) {      min-height: 40px;      min-width: 0;      padding-inline: 11px;      border-color: #afc7d8;      border-radius: 10px;      background: #ffffffb8;    }    #content #reset {      min-height: 40px;      padding-inline: 14px;      border-color: #9bc9ce;      border-radius: 10px;      background: #d9efef;      color: #1b5963;    }    #content #reset:hover { background: #c5e6e7; }    #content #filterNote {      margin-top: 10px;      padding-left: 9px;      border-left: 2px solid #86b4c5;    }    @media (max-width: 700px) {      #content .filters {        grid-template-columns: repeat(2, minmax(0, 1fr));      }      #content .filters :is(input, select) { width: 100%; }      #content #reset { grid-column: 1 / -1; justify-self: start; }    }  
   /* Périodes : raccourcis en pastilles */    #content .filters {      display: flex;      flex-wrap: wrap;      align-items: end;    }    #periodBar {      display: flex;      flex: 1 0 100%;      min-width: 0;      flex-wrap: wrap;      align-items: center;      gap: 7px;      padding-bottom: 10px;      border-bottom: 1px solid #c8dde6;    }    #content #periodBar button {      min-height: 32px;      padding: 5px 12px;      border: 1px solid transparent;      border-radius: 999px;      background: #eaf3f7;      color: #28536d;    }    #content #periodBar button:not(:disabled):hover {      background: #d9eaf3;    }    #content #periodBar button[aria-pressed="true"],    #content #reset[aria-pressed="true"] {      background: #286c9e;      border-color: #286c9e;      color: #fff;    }    #content #periodBar button:disabled {      opacity: .45;      cursor: default;    }    #content #periodBar :is(input, select) {      width: auto;      max-width: 100%;      min-height: 32px;    }    #periodRange {      margin-left: 4px;      color: #31566d;      font-weight: 650;    }  
+  /* Refonte visuelle : KPI, tableaux et répartition RI */
+    #content.wrap { max-width: 1640px; }
+    #flowKpis .kpi, #riConstatsKpis .kpi {
+      min-height: 108px; padding: 16px 20px; border: 0;
+      border-radius: 14px; text-align: left; align-items: flex-start;
+      color: #fff; box-shadow: 0 5px 14px #183a4c18;
+    }
+    #flowKpis .kpi::before { content: none; }
+    #flowKpis .kpi:nth-child(1) { background: linear-gradient(120deg, #153d7b, #1766aa); }
+    #flowKpis .kpi:nth-child(2) { background: linear-gradient(120deg, #006889, #007f96); }
+    #flowKpis .kpi.prod { background: linear-gradient(120deg, #09604e, #08785e); }
+    #flowKpis .kpi:nth-child(4) { background: linear-gradient(120deg, #533584, #71459b); color: #fff; }
+    #flowKpis .kpi strong, #riConstatsKpis .kpi strong {
+      font-size: clamp(26px, 3vw, 44px); font-weight: 600;
+    }
+    #flowKpis .kpi .note, #riConstatsKpis .kpi .note {
+      background: none; color: #fff; padding: 0;
+    }
+    #riConstatsKpis .kpi:nth-child(1) { background: #155c91; }
+    #riConstatsKpis .kpi:nth-child(2) { background: #a53456; }
+    #riConstatsKpis .kpi:nth-child(3) { background: #16746a; }
+    #riConstatsKpis .kpi:nth-child(4) { background: #505f76; }
+    #quality > .panel:has(> #riDonut) {
+      display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+      gap: 12px 16px; align-items: start;
+    }
+    #quality > .panel:has(> #riDonut) > :is(.section-head, #riConstatsKpis) {
+      grid-column: 1 / -1; margin: 0;
+    }
+    #riDonut { grid-column: 2; grid-row: 3; }
+    #quality #riConstatsTable { grid-column: 1; grid-row: 3; margin: 0; }
+    #agents .scroll, #quality .scroll { background: #fff; }
+    #agents :is(th, td), #quality :is(th, td) { padding: 8px 12px; }
+    #agents thead th, #quality thead th { z-index: 1; background: #e6eef9; }
+    #agents tbody tr:nth-child(even), #quality tbody tr:nth-child(even) { background: #f7f9fd; }
+    #quality #riConstatsTable table { min-width: 0; }
+    #riConstatsRows td:nth-child(2) { font-weight: 750; color: #173e5b; }
+    #rcSurveillancesRows td[style] { background: #ffebe5; }
+    #rcSurveillancesRows td:last-child { font-weight: 750; }
+    .ri-share { display: flex; align-items: center; justify-content: flex-end; gap: 8px; }
+    .ri-share-track {
+      width: clamp(34px, 7vw, 108px); height: 7px; border-radius: 99px;
+      background: #e9eef6; overflow: hidden;
+    }
+    .ri-share-track span { display: block; height: 100%; background: #287d99; border-radius: inherit; }
+    .ri-share-value { min-width: 7ch; white-space: nowrap; }
+    #riDonut {
+      margin: 0; padding: 16px; background: #fff; border: 1px solid #d6e5ed;
+      border-radius: 12px; min-width: 0;
+    }
+    #riDonut h3 { margin: 0 0 12px; color: #173e5b; font-size: 15px; }
+    .ri-donut-body {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px;
+    }
+    .ri-ring {
+      display: grid; place-items: center; width: min(148px, 100%); aspect-ratio: 1;
+      border-radius: 50%; flex-shrink: 0;
+    }
+    .ri-ring-center {
+      display: grid; place-content: center; text-align: center; width: 69%; aspect-ratio: 1;
+      border-radius: 50%; background: #fff; color: #173e5b;
+    }
+    .ri-ring-center strong { font-size: 28px; font-variant-numeric: tabular-nums; }
+    .ri-legend { flex: 1 1 160px; list-style: none; padding: 0; margin: 0; }
+    .ri-legend li {
+      display: grid; grid-template-columns: 9px minmax(0, 1fr) auto;
+      align-items: center; gap: 8px; padding: 5px 0; font-size: 12px;
+    }
+    .ri-dot { width: 9px; height: 9px; border-radius: 50%; }
+    @media (max-width: 900px) {
+      #quality > .panel:has(> #riDonut) { grid-template-columns: minmax(0, 1fr); }
+      #riDonut, #quality #riConstatsTable { grid-area: auto; }
+    }
   </style>
 </head>
 <body>
@@ -428,7 +501,7 @@
       <section class="panel" aria-labelledby="riConstatsTitre">  <div class="section-head">    <h2 id="riConstatsTitre">RI · Constats de non-qualité</h2>    
         <p id="riConstatsNote" class="note" role="status"></p>  </div>  
         <div id="riConstatsKpis" class="grid kpis"></div>  
-        <div id="riConstatsTable" class="scroll" hidden>    
+        <figure id="riDonut" aria-labelledby="riDonutTitle" hidden>  <h3 id="riDonutTitle">Répartition des RI par famille</h3>  <div class="ri-donut-body">    <div id="riRing" class="ri-ring" aria-hidden="true">      <div class="ri-ring-center">        <strong id="riDonutTotal"></strong>        <span class="note">Total RI</span>      </div>    </div>    <ul id="riDonutLegend" class="ri-legend"></ul>  </div></figure><div id="riConstatsTable" class="scroll" hidden>    
           <table aria-label="Motifs RI classés par fréquence">      
             <thead>        
               <tr>          
@@ -746,7 +819,34 @@
       }
       if (!agents.size) ligneVide(corps, 7, 'Aucune donnée sur cette période.');
     }
+    function afficherDonutRI(familles, total) {
+      const couleurs = ['#155c91', '#a53456', '#16746a', '#505f76'];
+      const segments = [];
+      const legende = el('riDonutLegend');
+      legende.replaceChildren();
+      let cumul = 0;
+      for (const [index, [libelle, nombre]] of [...familles].entries()) {
+        const couleur = couleurs[index];
+        const debut = cumul / total * 100;
+        cumul += nombre;
+        if (nombre > 0) segments.push(`${couleur} ${debut}% ${cumul / total * 100}%`);
+        const ligne = document.createElement('li');
+        const pastille = texte('span', '', 'ri-dot');
+        pastille.style.backgroundColor = couleur;
+        pastille.setAttribute('aria-hidden', 'true');
+        ligne.append(
+          pastille,
+          texte('span', libelle),
+          texte('strong', `${nf.format(nombre)} · ${pf.format(nombre / total)}`)
+        );
+        legende.append(ligne);
+      }
+      el('riRing').style.background = `conic-gradient(${segments.join(', ')})`;
+      el('riDonutTotal').textContent = nf.format(total);
+      el('riDonut').hidden = false;
+    }
     function afficherConstatsRI() {
+      el('riDonut').hidden = true;
       const cartes = el('riConstatsKpis');
       const corps = el('riConstatsRows');
       const table = el('riConstatsTable');
@@ -790,7 +890,7 @@ if (!motifs.has(cle)) {          motifs.set(cle, { libelle, total: 0, agents: ne
           detail: pf.format(total / lignes.length) + ' des RI'
         });
       }
-      const classement = [...motifs.values()].sort((a, b) =>
+      afficherDonutRI(familles, lignes.length);      const classement = [...motifs.values()].sort((a, b) =>
         b.total - a.total || ordre.compare(a.libelle, b.libelle)
       );
       for (const motif of classement) {
@@ -819,7 +919,7 @@ if (!motifs.has(cle)) {          motifs.set(cle, { libelle, total: 0, agents: ne
         titre.append(detail);
         ligne.append(titre);
         ligne.insertCell().textContent = nf.format(motif.total);
-        ligne.insertCell().textContent = pf.format(motif.total / lignes.length);
+        const part = motif.total / lignes.length;        const indicateur = texte('div', '', 'ri-share');        const piste = texte('span', '', 'ri-share-track');        piste.setAttribute('aria-hidden', 'true');        const barre = document.createElement('span');        barre.style.width = `${part * 100}%`;        piste.append(barre);        indicateur.append(piste, texte('span', pf.format(part), 'ri-share-value'));        ligne.insertCell().append(indicateur);
       }
       table.hidden = false;
     }
