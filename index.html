@@ -364,7 +364,8 @@
   <button type="button" data-period="week" aria-pressed="false">Semaine</button>          
   <button type="button" data-period="month" aria-pressed="false">Mois</button>          
   <button type="button" data-period="custom" aria-pressed="false">Personnalisée</button>          
-  <input id="periodDate" type="date" aria-label="Date de référence" hidden>          
+  <input id="periodDate" type="date" aria-label="Date de référence" hidden>  
+  <select id="periodWeek" aria-label="Semaine ISO" hidden></select>      
   <select id="periodYear" aria-label="Année" hidden></select>          
   <select id="periodMonth" aria-label="Mois" hidden></select>          
   <button id="periodPrev" type="button" hidden>‹ Précédent</button>          
@@ -977,7 +978,26 @@ if (!motifs.has(cle)) {          motifs.set(cle, { libelle, total: 0, agents: ne
       el('reset').setAttribute('aria-pressed', String(modeDates === 'realized'));
       el('startControl').hidden = !custom;
       el('endControl').hidden = !custom;
-      el('periodDate').hidden = !jourOuSemaine;
+      el('periodDate').hidden = modeDates !== 'day';
+      const selectSemaine = el('periodWeek');
+      selectSemaine.hidden = modeDates !== 'week';
+      if (modeDates === 'week') {
+        const [premierLundi] = bornesCalendrier('week', source.debut);
+        const options = [];
+        for (let lundi = premierLundi; lundi <= source.finPrevision;
+             lundi = decalerJour(lundi, 7)) {
+          const jeudi = jourUTC(decalerJour(lundi, 3));
+          const annee = jeudi.getUTCFullYear();
+          const premierJanvier = jourUTC(`${String(annee).padStart(4, '0')}-01-01`);
+          const numero = Math.ceil(((jeudi - premierJanvier) / 86400000 + 1) / 7);
+          const semaine = `S${String(numero).padStart(2, '0')}`;
+          const dimanche = decalerJour(lundi, 6);
+          const plage = `${df.format(jourUTC(lundi))} → ${df.format(jourUTC(dimanche))}`;
+          options.push(new Option(`${semaine} · ${annee} · ${plage}`, lundi));
+        }
+        selectSemaine.replaceChildren(...options);
+        selectSemaine.value = bornesCalendrier('week', dateRepere)[0];
+      }
       el('periodYear').hidden = !moisActif;
       el('periodMonth').hidden = !moisActif;
       el('periodPrev').hidden = !navigation;
@@ -1055,6 +1075,10 @@ if (!motifs.has(cle)) {          motifs.set(cle, { libelle, total: 0, agents: ne
         appliquerPeriode();
       });
     }
+    el('periodWeek').addEventListener('change', () => {      
+      if (!el('periodWeek').value) return;      
+      dateRepere = el('periodWeek').value;      
+      appliquerPeriode();    });    
     el('periodDate').addEventListener('change', () => {
       const choix = el('periodDate').value;
       if (dateISO(choix)) dateRepere = choix;
