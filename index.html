@@ -1180,15 +1180,7 @@ const lignes = [...fiches.values()].map(fiche => {        let volume = 0;
           }
           if (motif) anomalies.push(`${date} : ${motif}`);
         }
-        const incomplet = !heuresPubliees ||
-          !Array.isArray(source.productionParAgent) || anomalies.length > 0;
-        return {
-          ...fiche,
-          volume,
-          anomalies: anomalies.sort(),
-          heures: saisieValide ? totalHeures : null,
-          cadence: !incomplet && totalHeures > 0 ? volume / totalHeures : null
-        };
+        const jourSansHeures = debut === fin && volume !== 0 && totalHeures === 0;        return {          ...fiche,          volume,          anomalies: anomalies.sort(),          jourSansHeures,          heures: saisieValide ? totalHeures : null,          cadence: heuresPubliees && Array.isArray(source.productionParAgent) &&            totalHeures > 0 ? volume / totalHeures : null        };
 }).sort((a, b) =>        (b.cadence ?? -Infinity) - (a.cadence ?? -Infinity) ||        b.volume - a.volume || ordre.compare(a.agent, b.agent)      );      
 const meilleurs = lignes.filter(r => r.cadence !== null).slice(0, 5);      classement.hidden = !meilleurs.length;      classement.replaceChildren(        
 texte('h3', 'Meilleures atteintes'),        texte('p', 'Sur les heures réelles · le repère marque l’objectif.', 'note')      );      
@@ -1201,17 +1193,13 @@ texte('strong', `${r.agent} · ${r.site}`),          piste,          texte('stro
 for (const r of lignes) {        const tr = corps.insertRow();        const entete = texte('th', r.agent);        entete.scope = 'row';        tr.append(entete);        
 for (const valeur of [          r.nom, r.site, afficherValeur(r.volume),          afficherValeur(r.heures, decimal),          
 afficherValeur(r.cadence, decimal),          r.cadence === null ? '—' : ecart.format(r.cadence - objectif)        ]) {          tr.insertCell().textContent = valeur;        }        
-if (heuresPubliees && r.anomalies.length) {          const celluleHeures = tr.cells[4];          
-const detail = document.createElement('details');          
-const libelle = r.heures === null            ? 'Aucune heure valide'            : `${decimal.format(r.heures)} h · partiel`;          detail.append(texte('summary', libelle));          
-const liste = document.createElement('ul');          
-for (const anomalie of r.anomalies) {            liste.append(texte('li', anomalie, 'note'));          }          detail.append(liste);          celluleHeures.replaceChildren(detail);        }        
+if (heuresPubliees && r.jourSansHeures) {          const celluleHeures = tr.cells[4];          celluleHeures.textContent = r.heures === 0 ? '0 h · à vérifier' : 'Heures à vérifier';          celluleHeures.style.color = '#a61b1b';          celluleHeures.style.backgroundColor = '#fde8e8';          celluleHeures.style.fontWeight = '700';          celluleHeures.title = r.anomalies.join('\n');          tr.cells[5].textContent = '';        }   
 const cellule = tr.insertCell();        
 if (r.cadence === null) {   
   cellule.textContent = '—';        } else {          
 const classe = r.cadence >= objectif ? 'atteint' : 'sous-objectif';          cellule.append(texte('span', atteinte.format(r.cadence / objectif), `agent-badge ${classe}`));        }      }      
 if (!lignes.length) ligneVide(corps, 8, 'Aucune donnée par agent pour ces filtres.');      
-statut.textContent = heuresPubliees        ? 'Volume total ÷ heures réelles saisies. Objectif : 55 découpes/h. Une heure manquante ou incohérente empêche le calcul si du volume a été enregistré.'        : 'Les heures réelles ne sont pas encore publiées dans data.json.';    }    
+statut.textContent = heuresPubliees        ? 'Tous les actes de la période ÷ total des heures réelles saisies. Objectif : 55 découpes/h. Sur une journée, des actes sans heures valides sont signalés en rouge.'        : 'Les heures réelles ne sont pas encore publiées dans data.json.';
 el('content').addEventListener('change', afficher);    document.querySelector('[data-page="agents"]').addEventListener('click', afficher);  })();
 </script>
 </body>
