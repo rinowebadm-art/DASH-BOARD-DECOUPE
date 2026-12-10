@@ -411,7 +411,30 @@
       </div>
     </section>
     <section id="quality" aria-label="Qualité" hidden>
-      <section class="panel" aria-labelledby="riConstatsTitre">  <div class="section-head">    <h2 id="riConstatsTitre">RI · Constats de non-qualité</h2>    <p id="riConstatsNote" class="note" role="status"></p>  </div>  <div id="riConstatsKpis" class="grid kpis"></div>  <div id="riConstatsTable" class="scroll" hidden>    <table aria-label="Motifs RI classés par fréquence">      <thead>        <tr>          <th scope="col">Constat de NQ</th>          <th scope="col">Famille</th>          <th scope="col" aria-sort="descending">Nb RI</th>          <th scope="col">Part des RI</th>        </tr>      </thead>      <tbody id="riConstatsRows"></tbody>    </table>  </div></section><div id="qualityKpis" class="grid kpis"></div>      <div class="panel">        <div class="section-head">          <h2>Non-qualité par trigramme</h2>          <p class="note">Nb NQ = RC + RI, sans dédoublonnage. Taux NQ = Nb NQ ÷ volume traité sur la période sélectionnée.</p>        </div>        <div class="scroll">          <table>            <thead><tr>              <th scope="col">Trigramme</th>              <th scope="col">Agent</th>              <th scope="col">RC</th>              <th scope="col">RI</th>              <th scope="col">Nb NQ</th>              <th scope="col">Traité</th>              <th scope="col">Taux NQ</th>            </tr></thead>            <tbody id="qualityAgentRows"></tbody>          </table>        </div>      </div>
+      <section class="panel" aria-labelledby="riConstatsTitre">  <div class="section-head">    <h2 id="riConstatsTitre">RI · Constats de non-qualité</h2>    
+        <p id="riConstatsNote" class="note" role="status"></p>  </div>  
+        <div id="riConstatsKpis" class="grid kpis"></div>  
+        <div id="riConstatsTable" class="scroll" hidden>    
+          <table aria-label="Motifs RI classés par fréquence">      
+            <thead>        
+              <tr>          
+                <th scope="col">Constat de NQ</th>     
+        <th scope="col" aria-sort="descending">Nb RI</th>          
+                <th scope="col">Part des RI</th>        
+              </tr>      
+            </thead>      
+            <tbody id="riConstatsRows"></tbody>    
+          </table>  
+        </div>
+      </section>
+      <div id="qualityKpis" class="grid kpis"></div>      
+      <div class="panel">        
+        <div class="section-head">          
+          <h2>Non-qualité par trigramme</h2>          
+          <p class="note">Nb NQ = RC + RI, sans dédoublonnage. Taux NQ = Nb NQ ÷ volume traité sur la période sélectionnée.</p>        </div>        
+        <div class="scroll">          <table>            <thead><tr>              <th scope="col">Trigramme</th>              <th scope="col">Agent</th>              
+          <th scope="col">RC</th>              <th scope="col">RI</th>              <th scope="col">Nb NQ</th>              <th scope="col">Traité</th>              
+          <th scope="col">Taux NQ</th>            </tr></thead>            <tbody id="qualityAgentRows"></tbody>          </table>        </div>      </div>
       <div class="panel">
         <div class="section-head">
           <h2>Signalements par période</h2>
@@ -742,8 +765,8 @@
           : titre && !auteur ? 'Titre'
           : 'Autres';
         familles.set(famille, familles.get(famille) + 1);
-        if (!motifs.has(cle)) motifs.set(cle, { libelle, famille, total: 0 });
-        motifs.get(cle).total++;
+if (!motifs.has(cle)) {          motifs.set(cle, { libelle, total: 0, agents: new Map() });        }        const motif = motifs.get(cle);        motif.total++;        const code = String(ligne.agent ?? '').trim().toUpperCase();        const trigramme = /^[A-Z]{3}$/.test(code) ? code : '';        if (!motif.agents.has(trigramme)) {          motif.agents.set(trigramme, { trigramme, nom: '', total: 0 });        }        const agent = motif.agents.get(trigramme);        const nom = [ligne.nom, ligne.prenoms].filter(Boolean).join(' ').trim();        if (trigramme && nom) agent.nom = nom;        agent.total++;
+        
       }
       note.textContent = 'Tous sites · par date de lecture · un constat compté par ligne RI, sans dédoublonnage.';
       for (const [famille, total] of familles) {
@@ -757,10 +780,29 @@
       );
       for (const motif of classement) {
         const ligne = corps.insertRow();
-        const titre = texte('th', motif.libelle);
+        const titre = texte('th', '');
         titre.scope = 'row';
+        const detail = document.createElement('details');
+        const resume = texte('summary', motif.libelle);
+        resume.style.cursor = 'pointer';
+        resume.style.color = '#245b93';
+        const liste = document.createElement('ul');
+        liste.style.margin = '8px 0 4px';
+        liste.style.paddingLeft = '20px';
+        const agents = [...motif.agents.values()].sort((a, b) =>
+          Number(!a.trigramme) - Number(!b.trigramme) ||
+          b.total - a.total ||
+          ordre.compare(a.nom || a.trigramme, b.nom || b.trigramme)
+        );
+        for (const agent of agents) {
+          const nom = agent.trigramme
+            ? [agent.trigramme, agent.nom].filter(Boolean).join(' · ')
+            : 'Non attribué';
+          liste.append(texte('li', `${nom} — ${nf.format(agent.total)} RI`, 'note'));
+        }
+        detail.append(resume, liste);
+        titre.append(detail);
         ligne.append(titre);
-        ligne.insertCell().textContent = motif.famille;
         ligne.insertCell().textContent = nf.format(motif.total);
         ligne.insertCell().textContent = pf.format(motif.total / lignes.length);
       }
