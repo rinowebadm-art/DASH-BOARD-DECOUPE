@@ -391,19 +391,38 @@
       background: #ffebe3;
       font-size: clamp(24px, 2.6vw, 50px);
     }
-    #riConstatsKpis .kpi {
-      min-height: 108px; padding: 16px 20px; border: 0;
-      border-radius: 14px; text-align: left; align-items: flex-start;
-      color: #fff; box-shadow: 0 5px 14px #183a4c18;
+     #riConstatsKpis .kpi {
+      min-height: 100px;
+      padding: 12px 16px;
+      border: 1px solid #fff;
+      border-radius: 14px;
+      justify-content: center;
+      align-items: flex-start;
+      text-align: left;
+      color: #17364b;
     }
     #riConstatsKpis .kpi strong {
-      font-size: clamp(26px, 3vw, 44px); font-weight: 600;
+      font-size: clamp(26px, 3vw, 44px);
+      font-weight: 750;
     }
     #riConstatsKpis .kpi .note {
-      background: none; color: #fff; padding: 0;
+      color: #354f62;
     }
-    #riDonut { grid-column: 2; grid-row: 3; }
-    #quality #riConstatsTable { grid-column: 1; grid-row: 3; margin: 0; }
+    #riConstatsKpis .kpi:nth-child(1) { background: #dbf0fb; }
+    #riConstatsKpis .kpi:nth-child(2) { background: #e9e3fa; }
+    #riConstatsKpis .kpi:nth-child(3) { background: #dcf4ea; }
+    #riConstatsKpis .kpi:nth-child(4) { background: #f7eedb; }
+    #quality #riDonut { display: none; }
+    #quality #riConstatsTable { width: 100%; margin-top: 12px; }
+    #quality #riConstatsTable th:nth-child(2),
+    #quality #riConstatsTable th:nth-child(3) {
+      width: 1%;
+      white-space: nowrap;
+    }
+    #quality #riConstatsTable summary { overflow-wrap: anywhere; }
+    @media (max-width: 480px) {
+      #quality #riConstatsTable .ri-share-track { display: none; }
+    }
     #agents .scroll, #quality .scroll { background: #fff; }
     #agents :is(th, td), #quality :is(th, td) { padding: 8px 12px; }
     #agents thead th, #quality thead th { z-index: 1; background: #e6eef9; }
