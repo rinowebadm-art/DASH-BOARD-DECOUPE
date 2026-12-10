@@ -1200,7 +1200,7 @@ if (r.cadence === null) {
 const classe = r.cadence >= objectif ? 'atteint' : 'sous-objectif';          cellule.append(texte('span', atteinte.format(r.cadence / objectif), `agent-badge ${classe}`));        }      }      
 if (!lignes.length) ligneVide(corps, 8, 'Aucune donnée par agent pour ces filtres.');      
 statut.textContent = heuresPubliees        ? 'Tous les actes de la période ÷ total des heures réelles saisies. Objectif : 55 découpes/h. Sur une journée, des actes sans heures valides sont signalés en rouge.'        : 'Les heures réelles ne sont pas encore publiées dans data.json.';
-el('content').addEventListener('change', afficher);    document.querySelector('[data-page="agents"]').addEventListener('click', afficher);  })();
+}    el('content').addEventListener('change', afficher);    document.querySelector('[data-page="agents"]').addEventListener('click', afficher);  })();
 </script>
 </body>
 </html>
