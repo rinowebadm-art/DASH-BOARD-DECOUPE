@@ -554,7 +554,8 @@
         </table>
       </div>
     </section>
-    <section id="quality" aria-label="Qualité" hidden>
+    <section id="quality" aria-label="Qualité" hidden>      
+      <div id="qualityKpis" class="grid kpis"></div>
       <section class="panel" aria-labelledby="riConstatsTitre">  <div class="section-head">    <h2 id="riConstatsTitre">RI · Constats de non-qualité</h2>    
         <p id="riConstatsNote" class="note" role="status"></p>  </div>  
         <div id="riConstatsKpis" class="grid kpis"></div>  
@@ -572,13 +573,14 @@
         </div>
       </section>
       <section class="panel" aria-labelledby="rcSurveillancesTitre">        <div class="section-head">          <h2 id="rcSurveillancesTitre">RC par surveillance</h2>          <p id="rcSurveillancesNote" class="note" role="status"></p>        </div>        <div id="rcSurveillancesTable" class="scroll" hidden>          <table aria-labelledby="rcSurveillancesTitre">            <thead><tr id="rcSurveillancesEntete"></tr></thead>            <tbody id="rcSurveillancesRows"></tbody>          </table>        </div>      </section>      
-      <div id="qualityKpis" class="grid kpis"></div>    
       <div class="panel">        
         <div class="section-head">          
           <h2>Non-qualité par trigramme</h2>          
           <p class="note">Nb NQ = RC + RI, sans dédoublonnage. Chaque taux (RC ou RI) est calculé en divisant le nombre de signalements du type concerné par le volume traité de l’agent sur la période sélectionnée.</p>        </div>        
         <div class="scroll">          <table>            <thead><tr>              <th scope="col">Trigramme</th>              <th scope="col">Agent</th>              
-          <th scope="col">RC</th>              <th scope="col">RI</th>              <th scope="col">Nb NQ</th>              <th scope="col">Traité</th>              
+          <th scope="col"><button type="button" data-tri-nq="rc">RC ↕</button></th>          
+          <th scope="col"><button type="button" data-tri-nq="ri">RI ↕</button></th>          
+          <th scope="col">Nb NQ</th>              <th scope="col">Traité</th>              
           <th scope="col">Taux NQ RC</th>
           <th scope="col">Taux NQ RI</th>
         </tr></thead>            
@@ -799,6 +801,26 @@
       for (const nom of sites) ajouterLigne(corps, nom, [liste.get(nom), volumes.get(nom)]);
       if (!sites.length) ligneVide(corps, 3, 'Aucun site disponible.');
     }
+    let triNq = { colonne: '', sens: -1 };
+    const boutonsTriNq = document.querySelectorAll('[data-tri-nq]');
+    for (const bouton of boutonsTriNq) {
+      bouton.addEventListener('click', () => {
+        const colonne = bouton.dataset.triNq;
+        const sens = triNq.colonne === colonne ? -triNq.sens : -1;
+        triNq = { colonne, sens };
+        for (const autre of boutonsTriNq) {
+          const actif = autre.dataset.triNq === colonne;
+          const entete = autre.closest('th');
+          autre.textContent = `${autre.dataset.triNq.toUpperCase()} ${actif ? (sens < 0 ? '↓' : '↑') : '↕'}`;
+          if (actif) {
+            entete.setAttribute('aria-sort', sens < 0 ? 'descending' : 'ascending');
+          } else {
+            entete.removeAttribute('aria-sort');
+          }
+        }
+        render();
+      });
+    }
     function afficherQualiteParAgent(rc, ri) {
       const debut = el('start').value;
       const fin = el('end').value;
@@ -807,7 +829,7 @@
         source.production.filter(ligne => dansPeriode(ligne.date)),
         'volume'
       );
-      for (const [type, nombre] of [['RC', rc.length], ['RI', ri.length]]) {        carte(el('qualityKpis'), `Taux NQ ${type} global`,          traiteGlobal > 0 ? nombre / traiteGlobal : null, {            classe: 'qual',            format: pf,            detail: nf.format(nombre) + ' ' + type + ' ÷ ' +              afficherValeur(traiteGlobal) + ' traités · tous sites'          }        );      }
+for (const [type, nombre, date] of [        ['RC', rc.length, 'date de découpe'],        ['RI', ri.length, 'date de lecture']      ]) {        const taux = traiteGlobal > 0 ? pf.format(nombre / traiteGlobal) : '—';        carte(el('qualityKpis'), `Signalements ${type}`, nombre, {          classe: 'qual',          detail: `Taux NQ ${type} : ${taux} · ${afficherValeur(traiteGlobal)} traités · ${date}`        });      }      
       const corps = el('qualityAgentRows');
       corps.replaceChildren();
       if (![source.productionParAgent, source.rcDetail, source.riDetail].every(Array.isArray)) {
@@ -836,10 +858,8 @@
           if (dansPeriode(ligne.date)) fiche(ligne)[type]++;
         }
       }
-      for (const agent of [...agents.values()].sort((a, b) =>
-        Number(!a.trigramme) - Number(!b.trigramme) ||
-        ordre.compare(a.trigramme, b.trigramme)
-      )) {
+      for (const agent of [...agents.values()].sort((a, b) =>        
+        Number(!a.trigramme) - Number(!b.trigramme) ||        (triNq.colonne ? triNq.sens * (a[triNq.colonne] - b[triNq.colonne]) : 0) ||        ordre.compare(a.trigramme, b.trigramme)      )) {
         const nq = agent.rc + agent.ri;
         const ligne = corps.insertRow();
         const entete = texte('th', agent.trigramme || 'Non attribué');
@@ -1022,7 +1042,7 @@ if (!motifs.has(cle)) {          motifs.set(cle, { libelle, total: 0, agents: ne
       }
       table.hidden = false;
     }
-  function afficherQualite(rc, ri) {      afficherConstatsRI();      afficherRCSurveillances();      const cartes = el('qualityKpis');      cartes.replaceChildren();      carte(cartes, 'Signalements RC', rc.length, { classe: 'qual', detail: 'Comptés à la date de découpe' });      carte(cartes, 'Signalements RI', ri.length, { classe: 'qual', detail: 'Comptés à la date de lecture' });      afficherQualiteParAgent(rc, ri);    }
+  function afficherQualite(rc, ri) {      el('qualityKpis').replaceChildren();      afficherQualiteParAgent(rc, ri);      afficherConstatsRI();      afficherRCSurveillances();    }
     function render() {
       if (!source) return;
       const debut = el('start').value;
