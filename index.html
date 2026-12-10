@@ -411,7 +411,7 @@
       </div>
     </section>
     <section id="quality" aria-label="Qualité" hidden>
-      <div id="qualityKpis" class="grid kpis"></div>      <div class="panel">        <div class="section-head">          <h2>Non-qualité par trigramme</h2>          <p class="note">Nb NQ = RC + RI, sans dédoublonnage. Taux NQ = Nb NQ ÷ volume traité sur la période sélectionnée.</p>        </div>        <div class="scroll">          <table>            <thead><tr>              <th scope="col">Trigramme</th>              <th scope="col">Agent</th>              <th scope="col">RC</th>              <th scope="col">RI</th>              <th scope="col">Nb NQ</th>              <th scope="col">Traité</th>              <th scope="col">Taux NQ</th>            </tr></thead>            <tbody id="qualityAgentRows"></tbody>          </table>        </div>      </div>
+      <section class="panel" aria-labelledby="riConstatsTitre">  <div class="section-head">    <h2 id="riConstatsTitre">RI · Constats de non-qualité</h2>    <p id="riConstatsNote" class="note" role="status"></p>  </div>  <div id="riConstatsKpis" class="grid kpis"></div>  <div id="riConstatsTable" class="scroll" hidden>    <table aria-label="Motifs RI classés par fréquence">      <thead>        <tr>          <th scope="col">Constat de NQ</th>          <th scope="col">Famille</th>          <th scope="col" aria-sort="descending">Nb RI</th>          <th scope="col">Part des RI</th>        </tr>      </thead>      <tbody id="riConstatsRows"></tbody>    </table>  </div></section><div id="qualityKpis" class="grid kpis"></div>      <div class="panel">        <div class="section-head">          <h2>Non-qualité par trigramme</h2>          <p class="note">Nb NQ = RC + RI, sans dédoublonnage. Taux NQ = Nb NQ ÷ volume traité sur la période sélectionnée.</p>        </div>        <div class="scroll">          <table>            <thead><tr>              <th scope="col">Trigramme</th>              <th scope="col">Agent</th>              <th scope="col">RC</th>              <th scope="col">RI</th>              <th scope="col">Nb NQ</th>              <th scope="col">Traité</th>              <th scope="col">Taux NQ</th>            </tr></thead>            <tbody id="qualityAgentRows"></tbody>          </table>        </div>      </div>
       <div class="panel">
         <div class="section-head">
           <h2>Signalements par période</h2>
@@ -708,7 +708,66 @@
       }
       if (!agents.size) ligneVide(corps, 7, 'Aucune donnée sur cette période.');
     }
+    function afficherConstatsRI() {
+      const cartes = el('riConstatsKpis');
+      const corps = el('riConstatsRows');
+      const table = el('riConstatsTable');
+      const note = el('riConstatsNote');
+      cartes.replaceChildren();
+      corps.replaceChildren();
+      table.hidden = true;
+      const debut = el('start').value;
+      const fin = el('end').value;
+      const detail = Array.isArray(source.riDetail) ? source.riDetail : [];
+      if (!detail.some(ligne => typeof ligne.constatNq === 'string')) {
+        note.textContent = 'Constats RI indisponibles dans les données publiées.';
+        return;
+      }
+      const lignes = detail.filter(ligne => ligne.date >= debut && ligne.date <= fin);
+      if (!lignes.length) {
+        note.textContent = 'Aucun signalement RI sur la période sélectionnée.';
+        return;
+      }
+      const familles = new Map([
+        ['Auteur', 0], ['Titre', 0], ['Autres', 0], ['Non renseigné', 0]
+      ]);
+      const motifs = new Map();
+      for (const ligne of lignes) {
+        const libelle = ligne.constatNq?.trim() || 'Non renseigné';
+        const cle = libelle.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+        const auteur = /\bauteurs?\b/.test(cle);
+        const titre = /\btitres?\b/.test(cle);
+        const famille = !ligne.constatNq?.trim() ? 'Non renseigné'
+          : auteur && !titre ? 'Auteur'
+          : titre && !auteur ? 'Titre'
+          : 'Autres';
+        familles.set(famille, familles.get(famille) + 1);
+        if (!motifs.has(cle)) motifs.set(cle, { libelle, famille, total: 0 });
+        motifs.get(cle).total++;
+      }
+      note.textContent = 'Tous sites · par date de lecture · un constat compté par ligne RI, sans dédoublonnage.';
+      for (const [famille, total] of familles) {
+        carte(cartes, famille, total, {
+          classe: famille === 'Auteur' || famille === 'Titre' ? 'qual' : '',
+          detail: pf.format(total / lignes.length) + ' des RI'
+        });
+      }
+      const classement = [...motifs.values()].sort((a, b) =>
+        b.total - a.total || ordre.compare(a.libelle, b.libelle)
+      );
+      for (const motif of classement) {
+        const ligne = corps.insertRow();
+        const titre = texte('th', motif.libelle);
+        titre.scope = 'row';
+        ligne.append(titre);
+        ligne.insertCell().textContent = motif.famille;
+        ligne.insertCell().textContent = nf.format(motif.total);
+        ligne.insertCell().textContent = pf.format(motif.total / lignes.length);
+      }
+      table.hidden = false;
+    }
     function afficherQualite(rc, ri) {
+      afficherConstatsRI();
       const cartes = el('qualityKpis');
       cartes.replaceChildren();
       carte(cartes, 'Signalements RC', rc.length, { classe: 'qual', detail: 'Comptés à la date de découpe' });
