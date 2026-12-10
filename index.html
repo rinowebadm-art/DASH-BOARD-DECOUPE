@@ -717,21 +717,144 @@
     html[data-theme="dark"] #qualityKpis .kpi:nth-child(2) .quality-rate {
       color: #d2c2ff;
     }
+    /* En-tête et onglets façon LIRIS */
+    header.liris-header { background: #162c41; }
+    .liris-header .masthead {
+      display: grid;
+      grid-template-columns: 112px minmax(0, 1fr);
+      align-items: start;
+      gap: 0;
+      padding: 26px 0 26px 22px;
+    }
+    .liris-header .liris-brand { min-width: 0; }
+    .liris-header .liris-mark {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      place-items: center;
+      height: 114px;
+      margin-right: -24px;
+      padding-right: 14px;
+      background: linear-gradient(120deg, #274861, #142a40);
+      color: #fff;
+      font-size: 34px;
+      clip-path: polygon(20% 0, 80% 0, 100% 50%, 80% 100%, 20% 100%, 0 50%);
+    }
+    .liris-header .masthead .eyebrow {
+      margin: 0 0 6px;
+      padding: 10px 16px;
+      background: linear-gradient(90deg, #203e57, #2c506a);
+      color: #fff;
+      font-size: 14px;
+      line-height: 18px;
+      letter-spacing: .015em;
+      clip-path: none;
+    }
+    .liris-header .liris-titlebar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      min-height: 70px;
+      padding: 10px 22px 10px 20px;
+      background: linear-gradient(100deg, #fff, #e8eff3);
+    }
+    .liris-header .liris-title {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+    }
+    .liris-header .masthead h1 {
+      padding: 0;
+      background: none;
+      color: #172d43;
+      font-size: clamp(23px, 2.1vw, 32px);
+      clip-path: none;
+    }
+    .liris-header .masthead h1 span { color: #ad4117; }
+    .liris-header .liris-badge {
+      padding: 5px 10px;
+      border-radius: 5px;
+      background: #ad4117;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+    .liris-header #themeToggle {
+      background: #fff;
+      border: 1px solid #aabcc9;
+      color: #172d43;
+      white-space: nowrap;
+    }
+    .liris-header #themeToggle:focus-visible { outline-color: #245b93; }
+    .liris-header #status { display: block; margin: 6px 16px 0; }
+    .liris-header #status:empty { display: none; }
+    #content.wrap { --bord-entete: 22px; padding-top: 0; }
+    #content.wrap > nav,
+    html[data-theme="dark"] #content.wrap > nav {
+      width: calc(100% + var(--bord-entete) + var(--bord-entete));
+      max-width: none;
+      margin: 0 calc(0px - var(--bord-entete)) 14px;
+      padding: 8px var(--bord-entete) 0;
+      gap: 4px;
+      background: #fff;
+      border: 0;
+      border-bottom: 1px solid #cfe0eb;
+      border-radius: 0;
+      box-shadow: none;
+    }
+    #content.wrap > nav button,
+    html[data-theme="dark"] #content.wrap > nav button:not([aria-pressed="true"]) {
+      min-height: 40px;
+      padding: 8px 14px;
+      background: transparent;
+      border: 0;
+      border-radius: 8px 8px 0 0;
+      color: #365f76;
+      box-shadow: none;
+    }
+    #content.wrap > nav button:not([aria-pressed="true"]):hover,
+    html[data-theme="dark"] #content.wrap > nav button:not([aria-pressed="true"]):hover {
+      background: #eaf2f8;
+    }
+    #content.wrap > nav button[aria-pressed="true"] {
+      background: #3475ae;
+      color: #fff;
+    }
+    #content.wrap > nav button:focus-visible { outline-color: #245b93; }
+    @media (max-width: 600px) {
+      .liris-header .masthead {
+        grid-template-columns: 48px minmax(0, 1fr);
+        padding: 12px 0 12px 8px;
+      }
+      .liris-header .liris-mark {
+        height: 72px;
+        margin-right: -10px;
+        padding-right: 4px;
+        font-size: 21px;
+      }
+      .liris-header .masthead .eyebrow { font-size: 12px; padding: 6px 10px; }
+      .liris-header .liris-titlebar { padding: 10px 12px; }
+      #content.wrap { --bord-entete: 12px; }
+      #content.wrap > nav button { padding-inline: 10px; }
+    }
   </style>
 </head>
 <body>
-  <header>
-    <div class="wrap masthead">
-      <div>
-        <p class="eyebrow">Pilotage production · Tana / Diégo</p>
-        <h1>Dashboard <span>Découpe</span></h1>
-      </div>
-      <div class="row">
-        <button id="themeToggle" type="button">Mode sombre</button>
-        <span id="status" role="status">Chargement des données Découpe…</span>
-      </div>
-    </div>
-  </header>
+  <header class="liris-header">    
+    <div class="wrap masthead">      
+    <div class="liris-mark" aria-hidden="true">▦</div>      <div class="liris-brand">        
+      <p class="eyebrow">Production · Performance · Qualité</p>        
+      <div class="liris-titlebar">          
+        <div class="liris-title">            
+        <h1>Dashboard <span>Découpe</span></h1>            
+          <span class="liris-badge">Tana / Diégo</span>          
+        </div>          
+    <button id="themeToggle" type="button">Mode sombre</button>        </div>        
+      <span id="status" role="status">Chargement des données Découpe…</span>      </div>    </div>  </header>
   <main class="wrap" id="content" hidden>
     <nav class="row" aria-label="Rubriques">
       <button type="button" data-page="flux" aria-pressed="true" aria-controls="flux">Vue d’ensemble</button>
