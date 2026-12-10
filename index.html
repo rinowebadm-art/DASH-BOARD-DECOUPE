@@ -636,6 +636,87 @@
       border-color: #526987;
       color: #ecf3ff;
     }
+    /* Mode sombre inspiré de LIRIS */
+    html[data-theme="dark"] body {
+      background: linear-gradient(120deg, #1b344b, #172b3d 50%, #163438);
+      background-attachment: fixed;
+    }
+    html[data-theme="dark"] header { background: #162c41; }
+    html[data-theme="dark"] #themeToggle {
+      background: #fff;
+      border-color: #fff;
+      color: #172d43;
+    }
+    html[data-theme="dark"] #themeToggle:focus-visible {
+      outline-color: #a9d6ff;
+    }
+    html[data-theme="dark"] #flowKpis .kpi:nth-child(n) {
+      background: linear-gradient(145deg, #1b2c49, #16263d);
+      border-color: #40536b;
+      color: #f4f7fc;
+      box-shadow: inset 0 1px 0 #ffffff12;
+    }
+    html[data-theme="dark"] #flowKpis .kpi:nth-child(1) { --kpi-accent: #458dce; }
+    html[data-theme="dark"] #flowKpis .kpi:nth-child(2) { --kpi-accent: #9b86d8; }
+    html[data-theme="dark"] #flowKpis .kpi:nth-child(3) { --kpi-accent: #43af9d; }
+    html[data-theme="dark"] #flowKpis .kpi:nth-child(4) { --kpi-accent: #c7a065; }
+    html[data-theme="dark"] #flowKpis .kpi:nth-child(n)::before {
+      background: var(--kpi-accent);
+    }
+    html[data-theme="dark"] #flowKpis .kpi:nth-child(n) > span:first-child {
+      color: #c6d3e4;
+    }
+    html[data-theme="dark"] #flowKpis .kpi .note {
+      background: #263b55;
+      color: #d9e7f6;
+    }
+    html[data-theme="dark"] #flowKpis .kpi:nth-child(4) strong {
+      background: #302b47;
+      border-color: #504367;
+      color: #d2c2ff;
+    }
+    html[data-theme="dark"] #flux > .quality-zone {
+      background: #1b2d42d9;
+      border-color: #40536b;
+      box-shadow: none;
+    }
+    html[data-theme="dark"] #flux #overviewQuality .kpi {
+      background: #2b3b52;
+      border-color: #465974;
+      color: #f0f5ff;
+    }
+    html[data-theme="dark"] #flux #overviewQuality .kpi:hover {
+      background: #344963;
+    }
+    html[data-theme="dark"] #qualityKpis .kpi:nth-child(n),
+    html[data-theme="dark"] #riConstatsKpis .kpi:nth-child(n),
+    html[data-theme="dark"] #siteCards .site-card:nth-child(n):not([aria-pressed="true"]) {
+      background: linear-gradient(145deg, #283b52, #213146);
+      border-color: #465974;
+      color: #eff5ff;
+      box-shadow: none;
+    }
+    html[data-theme="dark"] #siteCards .site-card:nth-child(n):not([aria-pressed="true"]):hover,
+    html[data-theme="dark"] #siteCards .site-card[aria-pressed="true"] {
+      background: #294964;
+      border-color: #72afd7;
+    }
+    html[data-theme="dark"] #siteCards .site-card :is(.site-name, strong) {
+      color: #d7eaff;
+    }
+    html[data-theme="dark"] :is(#qualityKpis, #riConstatsKpis) .kpi .note {
+      color: #c6d3e4;
+      border-top-color: #ffffff26;
+    }
+    html[data-theme="dark"] #qualityKpis .quality-rate {
+      border-left-color: #ffffff30;
+    }
+    html[data-theme="dark"] #qualityKpis .kpi:first-child .quality-rate {
+      color: #ffdbac;
+    }
+    html[data-theme="dark"] #qualityKpis .kpi:nth-child(2) .quality-rate {
+      color: #d2c2ff;
+    }
   </style>
 </head>
 <body>
@@ -646,7 +727,7 @@
         <h1>Dashboard <span>Découpe</span></h1>
       </div>
       <div class="row">
-        <button id="themeToggle" type="button">Mode nuit</button>
+        <button id="themeToggle" type="button">Mode sombre</button>
         <span id="status" role="status">Chargement des données Découpe…</span>
       </div>
     </div>
@@ -1517,7 +1598,8 @@ if (!motifs.has(cle)) {          motifs.set(cle, { libelle, total: 0, agents: ne
       bouton.addEventListener('click', () => ouvrirPage(bouton.dataset.page));
     }
     el('reset').addEventListener('click', periodeRealisee);
-    el('themeToggle').addEventListener('click', () => {      const racine = document.documentElement;      const nuit = racine.dataset.theme !== 'dark';      racine.dataset.theme = nuit ? 'dark' : 'light';      el('themeToggle').textContent = nuit ? 'Mode jour' : 'Mode nuit';      if (window.Chart) {        window.Chart.defaults.color = nuit ? '#c7d6eb' : '#666';        window.Chart.defaults.borderColor = nuit ? '#34445f' : 'rgba(0, 0, 0, 0.1)';      }      if (page === 'flux' && source) render();    });
+    el('themeToggle').addEventListener('click', () => {      const racine = document.documentElement;      const nuit = racine.dataset.theme !== 'dark';      racine.dataset.theme = nuit ? 'dark' : 'light';      el('themeToggle').textContent = nuit ? 'Mode clair' : 'Mode sombre';
+if (window.Chart) {        window.Chart.defaults.color = nuit ? '#c7d6eb' : '#666';        window.Chart.defaults.borderColor = nuit ? '#34445f' : 'rgba(0, 0, 0, 0.1)';      }      if (page === 'flux' && source) render();    });
     el('allSites').addEventListener('click', () => {
       choisirSite('');
       el('site').focus();
