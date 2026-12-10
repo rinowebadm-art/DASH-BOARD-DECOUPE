@@ -441,7 +441,8 @@
           </table>  
         </div>
       </section>
-      <div id="qualityKpis" class="grid kpis"></div>      
+      <section class="panel" aria-labelledby="rcSurveillancesTitre">        <div class="section-head">          <h2 id="rcSurveillancesTitre">RC par surveillance</h2>          <p id="rcSurveillancesNote" class="note" role="status"></p>        </div>        <div id="rcSurveillancesTable" class="scroll" hidden>          <table aria-labelledby="rcSurveillancesTitre">            <thead><tr id="rcSurveillancesEntete"></tr></thead>            <tbody id="rcSurveillancesRows"></tbody>          </table>        </div>      </section>      
+      <div id="qualityKpis" class="grid kpis"></div>    
       <div class="panel">        
         <div class="section-head">          
           <h2>Non-qualité par trigramme</h2>          
@@ -822,8 +823,68 @@ if (!motifs.has(cle)) {          motifs.set(cle, { libelle, total: 0, agents: ne
       }
       table.hidden = false;
     }
+    function afficherRCSurveillances() {
+      const note = el('rcSurveillancesNote');
+      const table = el('rcSurveillancesTable');
+      const entete = el('rcSurveillancesEntete');
+      const corps = el('rcSurveillancesRows');
+      entete.replaceChildren();
+      corps.replaceChildren();
+      table.hidden = true;
+      if (!Array.isArray(source.rcSurveillances)) {
+        note.textContent = 'Suivi indisponible : vérifie l’en-tête Surveillance dans RC et republie les données.';
+        return;
+      }
+      const fin = el('end').value;
+      const annee = fin.slice(0, 4);
+      const debut = `${annee}-01-01`;
+      const comptes = new Map();
+      for (const r of source.rcSurveillances) {
+        if (r.date < debut || r.date > fin) continue;
+        if (!comptes.has(r.surveillance)) {
+          comptes.set(r.surveillance, { mois: Array(12).fill(0), total: 0 });
+        }
+        const fiche = comptes.get(r.surveillance);
+        fiche.mois[Number(r.date.slice(5, 7)) - 1] += r.nb;
+        fiche.total += r.nb;
+      }
+      const classement = [...comptes.entries()]
+        .filter(([, fiche]) => fiche.total >= 2)
+        .sort(([a, x], [b, y]) => y.total - x.total || ordre.compare(a, b))
+        .slice(0, 15);
+      note.textContent = `Top 15 · au moins 2 RC · tous sites · du ${df.format(jourUTC(debut))} au ${df.format(jourUTC(fin))}. Les RC sans surveillance renseignée sont exclus.`;
+      const mois = Array.from({ length: 12 }, (_, i) =>
+        `${annee} ${String(i + 1).padStart(2, '0')}`
+      );
+      for (const libelle of ['Surveillance', ...mois, 'Total']) {
+        const th = texte('th', libelle);
+        th.scope = 'col';
+        th.style.whiteSpace = 'nowrap';
+        if (libelle === 'Total') th.setAttribute('aria-sort', 'descending');
+        entete.append(th);
+      }
+      for (const [surveillance, fiche] of classement) {
+        const ligne = corps.insertRow();
+        const titre = texte('th', surveillance);
+        titre.scope = 'row';
+        ligne.append(titre);
+        for (const valeur of [...fiche.mois, fiche.total]) {
+          const cellule = ligne.insertCell();
+          cellule.textContent = nf.format(valeur);
+          if (valeur > 0) {
+            cellule.style.color = '#b42318';
+            cellule.style.fontWeight = '700';
+          }
+        }
+      }
+      if (!classement.length) {
+        ligneVide(corps, 14, 'Aucune surveillance n’atteint 2 RC sur cette période.');
+      }
+      table.hidden = false;
+    }
     function afficherQualite(rc, ri) {
       afficherConstatsRI();
+      afficherRCSurveillances();
       const cartes = el('qualityKpis');
       cartes.replaceChildren();
       carte(cartes, 'Signalements RC', rc.length, { classe: 'qual', detail: 'Comptés à la date de découpe' });
