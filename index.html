@@ -499,6 +499,68 @@
       #quality > .panel:has(> #riDonut) { grid-template-columns: minmax(0, 1fr); }
       #riDonut, #quality #riConstatsTable { grid-area: auto; }
     }
+    /* Glass : fond lumineux et panneaux translucides */
+    body {
+      background:
+        radial-gradient(ellipse at 10% 28%, #a5ddff 0%, transparent 34%),
+        radial-gradient(ellipse at 89% 18%, #c6bdfc 0%, transparent 35%),
+        radial-gradient(ellipse at 77% 78%, #a2ede8 0%, transparent 40%),
+        #edf1fa;
+      background-attachment: fixed;
+    }
+    #content > nav,
+    #content > nav + .panel,
+    #flux > .panel,
+    #agents.panel,
+    #agents .detail-agents,
+    #quality > .panel {
+      background: linear-gradient(145deg, #ffffffe6, #f8fbffb8);
+      border: 1px solid #ffffffed;
+      border-radius: 22px;
+      box-shadow: 0 12px 32px #30497717, inset 0 1px 0 #fff;
+      -webkit-backdrop-filter: blur(18px) saturate(125%);
+      backdrop-filter: blur(18px) saturate(125%);
+    }
+    #content > nav button[aria-pressed="true"],
+    #content #periodBar button[aria-pressed="true"],
+    #content #reset[aria-pressed="true"] {
+      background: linear-gradient(120deg, #086e9e, #4147bc);
+      border-color: transparent;
+      color: #fff;
+      box-shadow: 0 5px 14px #314fab35;
+    }
+    #content .filters :is(input, select) {
+      background: #ffffffe6;
+    }
+    #flowKpis .kpi {
+      min-height: clamp(150px, 11vw, 210px);
+      box-shadow: 0 9px 24px #30497715, inset 0 1px 0 #fff;
+    }
+    #flowKpis .kpi.prod {
+      background: linear-gradient(145deg, #087eaa, #3b42b5);
+      border-color: #ffffffbc;
+      color: #fff;
+      box-shadow: 0 10px 24px #364dba38, inset 0 1px 0 #ffffff80;
+    }
+    #flowKpis .kpi.prod > span:first-child { color: inherit; }
+    #flowKpis .kpi.prod::before { background: #ffffffb8; }
+    #qualityKpis .kpi {
+      border-color: #ffffffed;
+      box-shadow: 0 9px 24px #30497715, inset 0 1px 0 #fff;
+    }
+    #qualityKpis .kpi:first-child {
+      background: linear-gradient(145deg, #fff9edf2, #f4dfc8e8);
+    }
+    #qualityKpis .kpi:nth-child(2) {
+      background: linear-gradient(145deg, #f9f8fff2, #dcdafaeb);
+    }
+    #qualityKpis .quality-rate { border-left-color: #25335c33; }
+    /* Garder les textes et les chiffres lisibles dans les tableaux */
+    #agents .scroll, #quality .scroll { background: #fff; }
+    #agents thead th, #quality thead th {
+      background: #e8eefa;
+      color: #223b60;
+    }
   </style>
 </head>
 <body>
