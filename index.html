@@ -942,16 +942,133 @@ if (!motifs.has(cle)) {          motifs.set(cle, { libelle, total: 0, agents: ne
       }
       return [cle, cle];
     }
+    function bornerDate(cle) {
+      if (cle < source.debut) return source.debut;
+      if (cle > source.finPrevision) return source.finPrevision;
+      return cle;
+    }
+    function afficherChoixPeriode() {
+      if (!source) return;
+      const custom = modeDates === 'custom';
+      const moisActif = modeDates === 'month';
+      const jourOuSemaine = modeDates === 'day' || modeDates === 'week';
+      const navigation = moisActif || jourOuSemaine;
+      for (const bouton of boutonsPeriode) {
+        bouton.setAttribute('aria-pressed', String(bouton.dataset.period === modeDates));
+      }
+      el('reset').setAttribute('aria-pressed', String(modeDates === 'realized'));
+      el('startControl').hidden = !custom;
+      el('endControl').hidden = !custom;
+      el('periodDate').hidden = !jourOuSemaine;
+      el('periodYear').hidden = !moisActif;
+      el('periodMonth').hidden = !moisActif;
+      el('periodPrev').hidden = !navigation;
+      el('periodNext').hidden = !navigation;
+      if (jourOuSemaine) {
+        const champ = el('periodDate');
+        champ.min = source.debut;
+        champ.max = source.finPrevision;
+        champ.value = dateRepere;
+      }
+      if (moisActif) {
+        const annee = dateRepere.slice(0, 4);
+        const selectAnnee = el('periodYear');
+        const selectMois = el('periodMonth');
+        selectAnnee.replaceChildren();
+        selectMois.replaceChildren();
+        for (let a = Number(source.debut.slice(0, 4));
+             a <= Number(source.finPrevision.slice(0, 4)); a++) {
+          const valeur = String(a).padStart(4, '0');
+          selectAnnee.add(new Option(valeur, valeur));
+        }
+        for (let m = 1; m <= 12; m++) {
+          const valeur = String(m).padStart(2, '0');
+          const cle = `${annee}-${valeur}`;
+          const option = new Option(nomMois.format(jourUTC(`${cle}-01`)), valeur);
+          option.disabled = cle < source.debut.slice(0, 7) ||
+            cle > source.finPrevision.slice(0, 7);
+          selectMois.add(option);
+        }
+        selectAnnee.value = annee;
+        selectMois.value = dateRepere.slice(5, 7);
+      }
+      if (navigation) {
+        const [du, au] = bornesCalendrier(modeDates, dateRepere);
+        el('periodPrev').disabled = du <= source.debut;
+        el('periodNext').disabled = au >= source.finPrevision;
+      }
+      const du = el('start').value;
+      const au = el('end').value;
+      el('periodRange').textContent =
+        dateISO(du) && dateISO(au) && du <= au &&
+        du >= source.debut && au <= source.finPrevision
+          ? `${df.format(jourUTC(du))} → ${df.format(jourUTC(au))}`
+          : '';
+    }
+    function appliquerPeriode() {
+      if (!source) return;
+      if (modeDates === 'all' || modeDates === 'realized') {
+        el('start').value = source.debut;
+        el('end').value = modeDates === 'all' ? source.finPrevision : source.fin;
+      } else if (modeDates !== 'custom') {
+        dateRepere = bornerDate(dateISO(dateRepere) ? dateRepere : source.fin);
+        const [du, au] = bornesCalendrier(modeDates, dateRepere);
+        el('start').value = bornerDate(du);
+        el('end').value = bornerDate(au);
+      }
+      afficherChoixPeriode();
+      render();
+      el('content').dispatchEvent(new Event('change'));
+    }
+    function periodeRealisee() {
+      modeDates = 'realized';
+      appliquerPeriode();
+    }
+    for (const bouton of boutonsPeriode) {
+      bouton.addEventListener('click', () => {
+        if (!source) return;
+        const ancienMode = modeDates;
+        modeDates = bouton.dataset.period;
+        if (!['day', 'week', 'month'].includes(ancienMode)) {
+          dateRepere = ancienMode === 'custom' && dateISO(el('end').value)
+            ? el('end').value
+            : source.fin;
+        }
+        appliquerPeriode();
+      });
+    }
+    el('periodDate').addEventListener('change', () => {
+      const choix = el('periodDate').value;
+      if (dateISO(choix)) dateRepere = choix;
+      appliquerPeriode();
+    });
+    for (const id of ['periodYear', 'periodMonth']) {
+      el(id).addEventListener('change', () => {
+        const annee = el('periodYear').value;
+        const mois = el('periodMonth').value || dateRepere.slice(5, 7);
+        dateRepere = `${annee}-${mois}-01`;
+        appliquerPeriode();
+      });
+    }
+    for (const [id, sens] of [['periodPrev', -1], ['periodNext', 1]]) {
+      el(id).addEventListener('click', () => {
+        const [du, au] = bornesCalendrier(modeDates, dateRepere);
+        dateRepere = sens < 0 ? decalerJour(du, -1) : decalerJour(au, 1);
+        appliquerPeriode();
+      });
+    }
     async function charger() {
       el('refresh').disabled = true;
       el('status').textContent = 'Lecture de data.json…';
       try {
         const reponse = await fetch('./data.json?t=' + Date.now(), { cache: 'no-store' });
-        if (!reponse.ok) throw new Error('data.json inaccessible (HTTP ' + reponse.status + ').');
+        if (!reponse.ok) {
+          throw new Error('data.json inaccessible (HTTP ' + reponse.status + ').');
+        }
         const resultat = await reponse.json();
         verifierDonnees(resultat);
         const premierChargement = !source;
-        
+        const ancienSite = el('site').value;
         source = resultat;
         const sites = sitesDisponibles(effectifs());
         el('site').replaceChildren(new Option('Tous les sites', ''));
@@ -961,27 +1078,41 @@ if (!motifs.has(cle)) {          motifs.set(cle, { libelle, total: 0, agents: ne
           el(id).min = source.debut;
           el(id).max = source.finPrevision;
         }
-        if (suivreFin) el('end').value = source.fin;
-        const horsLimites = ['start', 'end'].some(id => {
-          const date = el(id).value;
-          return !date || date < source.debut || date > source.finPrevision;
-        });
-        const ts = source.ts;
-        const publication = typeof ts === 'number' || typeof ts === 'string' ? new Date(ts) : null;
+        const du = el('start').value;
+        const au = el('end').value;
+        const periodeInvalide = !dateISO(du) || !dateISO(au) ||
+          du > au || du < source.debut || au > source.finPrevision;
         el('content').hidden = false;
+        if (premierChargement || (modeDates === 'custom' && periodeInvalide)) {
+          periodeRealisee();
+        } else {
+          appliquerPeriode();
+        }
+        const ts = source.ts;
+        const publication = typeof ts === 'number' || typeof ts === 'string'
+          ? new Date(ts)
+          : null;
         el('status').textContent = publication && Number.isFinite(publication.getTime())
           ? 'Données publiées le ' + horodatage.format(publication) + ' (heure de Madagascar).'
           : 'Données chargées. Date de publication indisponible.';
-       if (premierChargement ||            (modeDates === 'custom' && (horsLimites || el('start').value > el('end').value))) {          periodeRealisee();        } else {          appliquerPeriode();        }
       } catch (erreur) {
-        el('status').textContent = 'Chargement impossible : ' + erreur.message +
-          (source ? ' Les dernières données chargées restent affichées.' : '');
+        el('status').textContent = 'Chargement impossible : ' + erreur.message;
       } finally {
         el('refresh').disabled = false;
       }
     }
-    for (const id of ['start', 'end']) {      el(id).addEventListener('change', () => {        afficherChoixPeriode();        render();      });    }    for (const id of ['site', 'group']) {      el(id).addEventListener('change', render);    }
-    for (const bouton of boutons) bouton.addEventListener('click', () => ouvrirPage(bouton.dataset.page));
+    for (const id of ['start', 'end']) {
+      el(id).addEventListener('change', () => {
+        afficherChoixPeriode();
+        render();
+      });
+    }
+    for (const id of ['site', 'group']) {
+      el(id).addEventListener('change', render);
+    }
+    for (const bouton of boutons) {
+      bouton.addEventListener('click', () => ouvrirPage(bouton.dataset.page));
+    }
     el('reset').addEventListener('click', periodeRealisee);
     el('refresh').addEventListener('click', charger);
     el('allSites').addEventListener('click', () => {
