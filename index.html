@@ -336,33 +336,71 @@
   /* Navigation et filtres — verre dépoli */    #content > nav,    #content > nav + .panel {      background: linear-gradient(135deg, #ffffffb8, #f4fbff69);      border: 1px solid #ffffffd9;      box-shadow: 0 6px 20px #173e5b0d;      -webkit-backdrop-filter: blur(14px);      backdrop-filter: blur(14px);    }    #content > nav {      width: fit-content;      max-width: 100%;      gap: 4px;      padding: 5px;      border-radius: 18px;    }    #content > nav button {      padding: 8px 16px;      border-radius: 14px;      background: transparent;      color: #284b63;    }    #content > nav button:hover { background: #ffffffb3; }    #content > nav button[aria-pressed="true"] {      background: linear-gradient(120deg, #245c85, #287b8b);      color: #fff;      box-shadow: 0 3px 8px #173e5b26;    }    #content > nav + .panel {      border-radius: 18px;      padding: 14px 16px;    }    #content .filters {      display: grid;      grid-template-columns: repeat(4, minmax(0, max-content)) max-content;      grid-template-columns: repeat(4, max-content) max-content;      gap: 10px 14px;    }    #content .filters label { color: #31566d; }    #content .filters :is(input, select) {      min-height: 40px;      min-width: 0;      padding-inline: 11px;      border-color: #afc7d8;      border-radius: 10px;      background: #ffffffb8;    }    #content #reset {      min-height: 40px;      padding-inline: 14px;      border-color: #9bc9ce;      border-radius: 10px;      background: #d9efef;      color: #1b5963;    }    #content #reset:hover { background: #c5e6e7; }    #content #filterNote {      margin-top: 10px;      padding-left: 9px;      border-left: 2px solid #86b4c5;    }    @media (max-width: 700px) {      #content .filters {        grid-template-columns: repeat(2, minmax(0, 1fr));      }      #content .filters :is(input, select) { width: 100%; }      #content #reset { grid-column: 1 / -1; justify-self: start; }    }  
   /* Périodes : raccourcis en pastilles */    #content .filters {      display: flex;      flex-wrap: wrap;      align-items: end;    }    #periodBar {      display: flex;      flex: 1 0 100%;      min-width: 0;      flex-wrap: wrap;      align-items: center;      gap: 7px;      padding-bottom: 10px;      border-bottom: 1px solid #c8dde6;    }    #content #periodBar button {      min-height: 32px;      padding: 5px 12px;      border: 1px solid transparent;      border-radius: 999px;      background: #eaf3f7;      color: #28536d;    }    #content #periodBar button:not(:disabled):hover {      background: #d9eaf3;    }    #content #periodBar button[aria-pressed="true"],    #content #reset[aria-pressed="true"] {      background: #286c9e;      border-color: #286c9e;      color: #fff;    }    #content #periodBar button:disabled {      opacity: .45;      cursor: default;    }    #content #periodBar :is(input, select) {      width: auto;      max-width: 100%;      min-height: 32px;    }    #periodRange {      margin-left: 4px;      color: #31566d;      font-weight: 650;    }  
   /* Refonte visuelle : KPI, tableaux et répartition RI */
-    #content.wrap { max-width: 1640px; }
-    #flowKpis .kpi, #riConstatsKpis .kpi {
+   #content.wrap { width: 100%; max-width: none; }
+    #flowKpis { gap: clamp(10px, 1vw, 20px); }
+    #flowKpis .kpi {
+      min-height: clamp(160px, 15vw, 280px);
+      padding: clamp(12px, 1.2vw, 22px);
+      gap: 12px;
+      border: 1px solid #ffffffed;
+      border-radius: 22px;
+      text-align: center;
+      color: #164453;
+      box-shadow: 0 8px 22px #183a4c0d;
+    }
+    #flowKpis .kpi::before {
+      background: var(--kpi-accent);
+      opacity: .85;
+    }
+    #flowKpis .kpi:nth-child(1) {
+      --kpi-accent: #2e879b;
+      background: linear-gradient(125deg, #d2f2fa, #a4ddf6);
+    }
+    #flowKpis .kpi:nth-child(2) {
+      --kpi-accent: #5d92b4;
+      background: linear-gradient(125deg, #e5e6fb, #bec2ef);
+    }
+    #flowKpis .kpi.prod {
+      --kpi-accent: #368f82;
+      background: linear-gradient(125deg, #d7f8f0, #96e6d0);
+    }
+    #flowKpis .kpi:nth-child(4) {
+      --kpi-accent: #db704d;
+      background: linear-gradient(125deg, #f0efdf, #dfd8b7);
+      color: #a53c20;
+    }
+    #flowKpis .kpi > span:first-child {
+      color: #42616f;
+      font-size: clamp(13px, 1vw, 17px);
+    }
+    #flowKpis .kpi strong {
+      font-size: clamp(25px, 3vw, 56px);
+      font-weight: 750;
+    }
+    #flowKpis .kpi .note {
+      background: #ffffff9e;
+      color: #355567;
+    }
+    #flowKpis .kpi:nth-child(4) > span:first-child {
+      color: inherit;
+    }
+    #flowKpis .kpi:nth-child(4) strong {
+      padding: 10px 6px;
+      border: 1px solid #efc3b3;
+      border-radius: 14px;
+      background: #ffebe3;
+      font-size: clamp(24px, 2.6vw, 50px);
+    }
+    #riConstatsKpis .kpi {
       min-height: 108px; padding: 16px 20px; border: 0;
       border-radius: 14px; text-align: left; align-items: flex-start;
       color: #fff; box-shadow: 0 5px 14px #183a4c18;
     }
-    #flowKpis .kpi::before { content: none; }
-    #flowKpis .kpi:nth-child(1) { background: linear-gradient(120deg, #153d7b, #1766aa); }
-    #flowKpis .kpi:nth-child(2) { background: linear-gradient(120deg, #006889, #007f96); }
-    #flowKpis .kpi.prod { background: linear-gradient(120deg, #09604e, #08785e); }
-    #flowKpis .kpi:nth-child(4) { background: linear-gradient(120deg, #533584, #71459b); color: #fff; }
-    #flowKpis .kpi strong, #riConstatsKpis .kpi strong {
+    #riConstatsKpis .kpi strong {
       font-size: clamp(26px, 3vw, 44px); font-weight: 600;
     }
-    #flowKpis .kpi .note, #riConstatsKpis .kpi .note {
+    #riConstatsKpis .kpi .note {
       background: none; color: #fff; padding: 0;
-    }
-    #riConstatsKpis .kpi:nth-child(1) { background: #155c91; }
-    #riConstatsKpis .kpi:nth-child(2) { background: #a53456; }
-    #riConstatsKpis .kpi:nth-child(3) { background: #16746a; }
-    #riConstatsKpis .kpi:nth-child(4) { background: #505f76; }
-    #quality > .panel:has(> #riDonut) {
-      display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
-      gap: 12px 16px; align-items: start;
-    }
-    #quality > .panel:has(> #riDonut) > :is(.section-head, #riConstatsKpis) {
-      grid-column: 1 / -1; margin: 0;
     }
     #riDonut { grid-column: 2; grid-row: 3; }
     #quality #riConstatsTable { grid-column: 1; grid-row: 3; margin: 0; }
