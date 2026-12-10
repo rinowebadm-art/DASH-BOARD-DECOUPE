@@ -561,6 +561,81 @@
       background: #e8eefa;
       color: #223b60;
     }
+    #themeToggle {
+      background: #fff;
+      border-color: #fff;
+      border-radius: 999px;
+      color: #172d43;
+      padding-inline: 16px;
+    }
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --ink: #ecf3ff;
+      --muted: #b9c9df;
+      --card: #18243a;
+      --soft: #233450;
+      --border: #384b68;
+      --blue: #a9d6ff;
+      --amber: #ffd399;
+    }
+    html[data-theme="dark"] body {
+      background:
+        radial-gradient(ellipse at 12% 22%, #174c68 0%, transparent 43%),
+        radial-gradient(ellipse at 88% 18%, #3b3069 0%, transparent 42%),
+        radial-gradient(ellipse at 80% 95%, #16484f 0%, transparent 42%),
+        #10182a;
+      background-attachment: fixed;
+    }
+    html[data-theme="dark"] header { background: #111b30; }
+    html[data-theme="dark"] #themeToggle {
+      background: #24334f;
+      border-color: #526987;
+      color: #fff;
+    }
+    html[data-theme="dark"] :is(
+      #content > nav, #content > nav + .panel, #flux > .panel,
+      #agents.panel, #agents .detail-agents, #agents .agent-ranking,
+      #quality > .panel
+    ) {
+      background: linear-gradient(145deg, #263653e8, #18243acc);
+      border-color: #7186a45c;
+      box-shadow: 0 12px 32px #0004, inset 0 1px 0 #ffffff18;
+    }
+    html[data-theme="dark"] #content > nav button:not([aria-pressed="true"]),
+    html[data-theme="dark"] #content #periodBar button:not([aria-pressed="true"]),
+    html[data-theme="dark"] #content #reset:not([aria-pressed="true"]),
+    html[data-theme="dark"] #content .filters :is(input, select) {
+      background: #22334e;
+      border-color: #526987;
+      color: #e3eeff;
+    }
+    html[data-theme="dark"] :is(
+      .production-zone h2, #agents h2, #quality h2, #agents .agent-ranking h3,
+      #agents .agent-ranking-row, #agents .detail-agents tbody th,
+      #content .filters label, #periodRange, #riConstatsRows td:nth-child(2)
+    ) { color: #d5e6ff; }
+    html[data-theme="dark"] :is(#agents, #quality) .scroll {
+      background: #172338;
+      border-color: #384b68;
+    }
+    html[data-theme="dark"] :is(#agents, #quality) thead th {
+      background: #293c59;
+      color: #ecf3ff;
+    }
+    html[data-theme="dark"] :is(#agents, #quality) tbody tr:nth-child(even) {
+      background: #1d2b43;
+    }
+    html[data-theme="dark"] :is(#agents, #quality) tbody tr:hover {
+      background: #263a57;
+    }
+    html[data-theme="dark"] #riConstatsRows summary {
+      color: #aad7ff !important;
+    }
+    html[data-theme="dark"] #content [data-tri-nq] {
+      background: #233450;
+      border-color: #526987;
+      color: #ecf3ff;
+    }
   </style>
 </head>
 <body>
@@ -571,7 +646,7 @@
         <h1>Dashboard <span>Découpe</span></h1>
       </div>
       <div class="row">
-        <button id="refresh" type="button">Actualiser</button>
+        <button id="themeToggle" type="button">Mode nuit</button>
         <span id="status" role="status">Chargement des données Découpe…</span>
       </div>
     </div>
@@ -1397,8 +1472,7 @@ if (!motifs.has(cle)) {          motifs.set(cle, { libelle, total: 0, agents: ne
       });
     }
     async function charger() {
-      el('refresh').disabled = true;
-      el('status').textContent = 'Lecture de data.json…';
+            el('status').textContent = 'Lecture de data.json…';
       try {
         const reponse = await fetch('./data.json?t=' + Date.now(), { cache: 'no-store' });
         if (!reponse.ok) {
@@ -1427,18 +1501,8 @@ if (!motifs.has(cle)) {          motifs.set(cle, { libelle, total: 0, agents: ne
         } else {
           appliquerPeriode();
         }
-        const ts = source.ts;
-        const publication = typeof ts === 'number' || typeof ts === 'string'
-          ? new Date(ts)
-          : null;
-        el('status').textContent = publication && Number.isFinite(publication.getTime())
-          ? 'Données publiées le ' + horodatage.format(publication) + ' (heure de Madagascar).'
-          : 'Données chargées. Date de publication indisponible.';
-      } catch (erreur) {
-        el('status').textContent = 'Chargement impossible : ' + erreur.message;
-      } finally {
-        el('refresh').disabled = false;
-      }
+       el('status').textContent = '';
+      } catch (erreur) {        el('status').textContent = 'Chargement impossible : ' + erreur.message;      }
     }
     for (const id of ['start', 'end']) {
       el(id).addEventListener('change', () => {
@@ -1453,7 +1517,7 @@ if (!motifs.has(cle)) {          motifs.set(cle, { libelle, total: 0, agents: ne
       bouton.addEventListener('click', () => ouvrirPage(bouton.dataset.page));
     }
     el('reset').addEventListener('click', periodeRealisee);
-    el('refresh').addEventListener('click', charger);
+    el('themeToggle').addEventListener('click', () => {      const racine = document.documentElement;      const nuit = racine.dataset.theme !== 'dark';      racine.dataset.theme = nuit ? 'dark' : 'light';      el('themeToggle').textContent = nuit ? 'Mode jour' : 'Mode nuit';      if (window.Chart) {        window.Chart.defaults.color = nuit ? '#c7d6eb' : '#666';        window.Chart.defaults.borderColor = nuit ? '#34445f' : 'rgba(0, 0, 0, 0.1)';      }      if (page === 'flux' && source) render();    });
     el('allSites').addEventListener('click', () => {
       choisirSite('');
       el('site').focus();
