@@ -851,7 +851,7 @@ if (!motifs.has(cle)) {          motifs.set(cle, { libelle, total: 0, agents: ne
       el('siteControl').hidden = page === 'quality';
       el('groupControl').hidden = page === 'agents';
       el('filterNote').textContent = {
-        flux: 'Le filtre Site ne change que le Découpé. Prévu, Reçu, QP, RC et RI restent globaux.',
+        flux: 'Le filtre Site s’applique au Découpé, aux RC et aux RI. Prévu, Reçu et QP restent globaux.',
         agents: 'Le site filtre le tableau. Les dates filtrent les volumes, pas les effectifs recensés.',
         quality: 'Les signalements qualité sont globaux, quel que soit le site sélectionné dans les autres vues.'
       }[page];
@@ -888,7 +888,26 @@ if (!motifs.has(cle)) {          motifs.set(cle, { libelle, total: 0, agents: ne
       carte(cartes, 'Reçu global', recu);
       carte(cartes, libelle, realise, { classe: 'prod' });
       carte(cartes, 'QP globale', qp, { format: pf, detail: 'Reçu ÷ prévu sur les jours comparables' });
-      const qualiteAccueil = el('overviewQuality');      qualiteAccueil.replaceChildren();      carte(qualiteAccueil, 'Signalements RC', source.rc.filter(dansPeriode).length, {        classe: 'qual', detail: 'Voir le détail qualité', action: () => ouvrirPage('quality', true)      });      carte(qualiteAccueil, 'Signalements RI', source.ri.filter(dansPeriode).length, {        classe: 'qual', detail: 'Voir le détail qualité', action: () => ouvrirPage('quality', true)      });
+      const qualiteAccueil = el('overviewQuality');
+      qualiteAccueil.replaceChildren();
+      for (const [type, dates, detail] of [
+        ['RC', source.rc, source.rcDetail],
+        ['RI', source.ri, source.riDetail]
+      ]) {
+        const sitesPublies = Array.isArray(detail) &&
+          detail.length === dates.length &&
+          detail.every(ligne => typeof ligne?.site === 'string' && ligne.site.trim());
+        const compteur = !site
+          ? dates.filter(dansPeriode).length
+          : sitesPublies
+            ? detail.filter(ligne => ligne.site === site && dansPeriode(ligne.date)).length
+            : null;
+        carte(qualiteAccueil, `Signalements ${type}${site ? ' · ' + site : ''}`, compteur, {
+          classe: 'qual',
+          detail: compteur === null ? 'Détail par site non publié' : 'Voir la qualité tous sites',
+          action: () => ouvrirPage('quality', true)
+        });
+      }
       const notes = [];
       if (el('group').value === 'week') notes.push('Semaines regroupées à partir du lundi.');
       if (!site && Number.isFinite(realise) && Number.isFinite(recu)) {
