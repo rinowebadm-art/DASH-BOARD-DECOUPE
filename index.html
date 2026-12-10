@@ -332,8 +332,7 @@
     .detail-agents tbody th { color: #225776; }
    /* Vue d’ensemble : Qualité, sites et graphique */    #flux > .quality-zone {      min-width: 0;      margin-bottom: 14px;      padding: 20px;      border: 1px solid #fff;      border-radius: 20px;      background: linear-gradient(135deg, #276d9d, #3d5d91);      color: #fff;      box-shadow: 0 8px 20px #183a4c12;    }    #flux > .quality-zone h2 { color: #fff; }    #overviewQuality { margin-bottom: 0; }    #overviewQuality .kpi {      min-height: 105px;      padding: 12px;      border-radius: 14px;      background: #ffffff18;      border-color: #ffffff70;      color: #fff;    }    #overviewQuality .kpi::before { content: none; }    #overviewQuality .kpi:hover { background: #ffffff2b; }    #overviewQuality .kpi:focus-visible { outline-color: #fff; }    #overviewQuality .kpi .note {      background: transparent;      color: #fff;      text-decoration: underline;      text-underline-offset: 3px;    }    #siteCards .site-card:nth-child(odd):not([aria-pressed="true"]) {      background: #eef0fa;    }    #siteCards .site-card:nth-child(even):not([aria-pressed="true"]) {      background: #edf7f6;    }    @media (min-width: 1200px) {      #flux {        grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) minmax(0, 2.2fr);        grid-template-rows: auto auto 1fr;        grid-template-areas:          "prod prod prod"          "qual sites chart"          "qual cards chart";      }      #flux > .quality-zone,      #flux > .panel {        align-self: stretch;        margin-bottom: 0;      }      #flux > .panel {        display: flex;        flex-direction: column;      }      #flux .plot {        flex: 1 1 auto;        min-height: 320px;      }      #overviewQuality { grid-template-columns: 1fr; }      #noSites {        grid-area: cards;        align-self: start;        transform: none;      }    }    @media (max-width: 1199px) {      #flux { display: block; }      #flux > .panel { margin-bottom: 14px; }      #flux > .section-head { margin-bottom: 9px; }      #siteCards {        grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));      }      #noSites { transform: none; }    }  
   /* Effet verre dépoli — Vue d’ensemble */    body {      background:        radial-gradient(ellipse at 8% 12%, #cde7f4 0%, transparent 52%),        radial-gradient(ellipse at 88% 22%, #d2f0eb 0%, transparent 54%),        radial-gradient(ellipse at 48% 80%, #dddff4 0%, transparent 58%),        #edf5f6;      background-attachment: fixed;    }    #flux > .quality-zone,    #flux > .panel,    #siteCards .site-card {      border: 1px solid rgba(255, 255, 255, .85);      border-radius: 22px;      box-shadow: 0 10px 30px rgba(46, 83, 108, .07),                  inset 0 1px 0 rgba(255, 255, 255, .45);      backdrop-filter: blur(14px);    }    #flux > .quality-zone {      display: flex;      flex-direction: column;      padding: clamp(16px, 1.3vw, 26px);      background: linear-gradient(145deg,        rgba(56, 156, 218, .86), rgba(44, 105, 174, .87));    }    #overviewQuality {      flex: 1;      grid-template-columns: repeat(2, minmax(0, 1fr));      align-content: center;      gap: 12px;    }    #flux #overviewQuality .kpi {      min-height: 155px;      background: rgba(255, 255, 255, .15);      border-color: rgba(255, 255, 255, .42);      border-radius: 18px;      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22);    }    #flux #overviewQuality .kpi:hover {      background: rgba(255, 255, 255, .26);    }    #overviewQuality .kpi strong {      font-size: clamp(34px, 4vw, 60px);    }    #flux > .panel {      background: linear-gradient(145deg,        rgba(255, 255, 255, .53), rgba(248, 255, 255, .34));    }    #siteCards .site-card:nth-child(odd):not([aria-pressed="true"]) {      background: rgba(246, 244, 255, .57);    }    #siteCards .site-card:nth-child(even):not([aria-pressed="true"]) {      background: rgba(241, 254, 252, .55);    }    #siteCards .site-card:nth-child(n):not([aria-pressed="true"]):hover {      background: rgba(255, 255, 255, .78);    }    #siteCards .site-card strong {      color: #2d647b;      font-size: clamp(28px, 2.7vw, 46px);    }    #siteCards .site-card[aria-pressed="true"] {      background: rgba(219, 240, 251, .82);      border-color: #255b83;    }    @media (max-width: 480px) {      #overviewQuality { grid-template-columns: 1fr; }    }  
-  </style>
-</head>
+  /* Découpeurs : cartes givrées, classement et badges */    #agents.panel,    #agents .detail-agents,    #agents .agent-ranking {      background: rgba(255, 255, 255, .62);      border: 1px solid rgba(255, 255, 255, .9);      border-radius: 18px;      box-shadow: 0 8px 22px #183a4c12;      backdrop-filter: blur(14px);    }    #agents > .scroll { margin-bottom: 16px; }    #agents .agent-ranking { margin: 14px 0; padding: 16px; }    #agents .agent-ranking h3 { margin: 0 0 4px; color: #173e5b; }    #agents .agent-ranking-row {      display: grid;      grid-template-columns: minmax(85px, 140px) minmax(0, 1fr) 52px;      align-items: center;      gap: 10px;      margin-top: 10px;      color: #173e5b;    }    #agents .agent-ranking-row > :last-child { text-align: right; }    #agents .agent-ranking-track {      position: relative;      height: 12px;      border-radius: 999px;      background: #e1ebf4;    }    #agents .agent-ranking-track span {      display: block;      height: 100%;      border-radius: inherit;      background: #218572;    }    #agents .agent-ranking-track .sous-objectif { background: #d78b36; }    #agents .agent-ranking-track i {      position: absolute;      inset-block: -3px;      border-left: 2px solid #173e5b;    }    #agents .detail-agents table { min-width: 820px; }    #agents .detail-agents th:nth-child(2),    #agents .detail-agents td:nth-child(2),    #agents .detail-agents th:nth-child(3),    #agents .detail-agents td:nth-child(3) { text-align: left; }    #agents .agent-badge {      display: inline-block;      padding: 4px 9px;      border-radius: 999px;      font-weight: 750;      white-space: nowrap;    }    #agents .agent-badge.atteint { background: #d8f3e9; color: #095a48; }    #agents .agent-badge.sous-objectif { background: #fff0da; color: #854712; }  </style></head>
 <body>
   <header>
     <div class="wrap masthead">
@@ -866,7 +865,7 @@
     <p class="note" role="status"></p>    
     <div class="scroll">      
     <table>        
-    <thead><tr>  <th scope="col">Trigramme</th>  <th scope="col">Agent</th>  <th scope="col">Site</th>  <th scope="col">Volume découpé</th>  <th scope="col">Jours de production</th>  <th scope="col">Découpes/h estimées</th>  <th scope="col">Écart à 55/h</th></tr></thead>        
+    <thead><tr>  <th scope="col">Trigramme</th>  <th scope="col">Agent</th>  <th scope="col">Site</th>  <th scope="col">Volume découpé</th>  <th scope="col">Jours de production</th>  <th scope="col">Découpes/h estimées</th>  <th scope="col">Écart à 55/h</th>  <th scope="col" aria-sort="descending">Atteinte estimée</th></tr></thead>        
     <tbody></tbody>      
     </table>    
     </div>`;  onglet.append(bloc);  
@@ -906,12 +905,48 @@ for (const ligne of lignes) {
   cumul.volume += ligne.volume;
   cumul.jours.add(ligne.date);
 }
-const resultats = [...totaux.values()].sort((a, b) =>      b.volume - a.volume || a.agent.localeCompare(b.agent));    corps.replaceChildren();    
+const objectif = 55;
+const cadence = ligne => ligne.volume / (ligne.jours.size * 8);
+const formatAtteinte = new Intl.NumberFormat('fr-FR', {
+  style: 'percent', maximumFractionDigits: 0
+});
+const resultats = [...totaux.values()].sort((a, b) =>
+  cadence(b) - cadence(a) || b.volume - a.volume || ordre.compare(a.agent, b.agent)
+);
+corps.replaceChildren();
+let classement = bloc.querySelector('.agent-ranking');
+if (!classement) {
+  classement = texte('section', '', 'agent-ranking');
+  statut.after(classement);
+}
+classement.hidden = !resultats.length;
+classement.replaceChildren(
+  texte('h3', 'Meilleures atteintes'),
+  texte('p', 'Classement de la sélection · le repère marque l’objectif.', 'note')
+);
+const echelle = Math.max(1.15, ...resultats.slice(0, 5).map(ligne => cadence(ligne) / objectif));
+for (const ligne of resultats.slice(0, 5)) {
+  const taux = cadence(ligne) / objectif;
+  const rang = texte('div', '', 'agent-ranking-row');
+  const piste = texte('div', '', 'agent-ranking-track');
+  piste.setAttribute('aria-hidden', 'true');
+  const barre = texte('span', '', taux >= 1 ? 'atteint' : 'sous-objectif');
+  barre.style.width = `${Math.max(0, taux) / echelle * 100}%`;
+  const repere = texte('i', '');
+  repere.style.left = `${100 / echelle}%`;
+  piste.append(barre, repere);
+  rang.append(
+    texte('strong', `${ligne.agent} · ${ligne.site}`),
+    piste,
+    texte('strong', formatAtteinte.format(taux))
+  );
+  classement.append(rang);
+}    
 for (const ligne of resultats) {      const tr = document.createElement('tr');      
 const agent = document.createElement('th');      agent.scope = 'row';      agent.textContent = ligne.agent;      tr.append(agent);      
-const heuresEstimees = ligne.jours.size * 8;const productivite = ligne.volume / heuresEstimees;const formatHoraire = new Intl.NumberFormat('fr-FR', {  maximumFractionDigits: 1});const formatEcart = new Intl.NumberFormat('fr-FR', {  maximumFractionDigits: 1,  signDisplay: 'exceptZero'});for (const valeur of [  ligne.nomComplet || 'Non renseigné',  ligne.site,  nombre.format(ligne.volume),  nombre.format(ligne.jours.size),  formatHoraire.format(productivite),  formatEcart.format(productivite - 55)]) {      
+const heuresEstimees = ligne.jours.size * 8;const productivite = ligne.volume / heuresEstimees;const formatHoraire = new Intl.NumberFormat('fr-FR', {  maximumFractionDigits: 1});const formatEcart = new Intl.NumberFormat('fr-FR', {  maximumFractionDigits: 1,  signDisplay: 'exceptZero'});for (const valeur of [  ligne.nomComplet || 'Non renseigné',  ligne.site,  nombre.format(ligne.volume),  nombre.format(ligne.jours.size),  formatHoraire.format(productivite),  formatEcart.format(productivite - objectif), formatAtteinte.format(productivite / objectif)]) {      
 const td = document.createElement('td');        
-td.textContent = valeur;        
+if (tr.cells.length === 7) {  const atteint = productivite >= objectif;  const badge = texte('span', valeur, `agent-badge ${atteint ? 'atteint' : 'sous-objectif'}`);  badge.setAttribute('aria-label', `${valeur} · ${atteint ? 'Objectif atteint' : 'Sous l’objectif'}`);  td.append(badge);} else {  td.textContent = valeur;}        
 tr.append(td);      }      
 corps.append(tr);    }    
 statut.textContent = resultats.length      ? 'Productivité estimée = volume découpé ÷ (jours distincts renseignés × 8 h). Objectif : 55 découpes/h, soit 440 par jour.'      : 'Aucun volume par agent pour ces filtres.';  }  
