@@ -529,6 +529,11 @@
       "date": "2026-12-03",
       "surveillance": "CNIEL-MDIA",
       "nb": 1
+    },
+    {
+      "date": "2026-11-26",
+      "surveillance": "SFPR-MDIA",
+      "nb": 1
     }
   ],
   "heuresParAgent": [
@@ -18120,6 +18125,7 @@
     "2026-11-20",
     "2026-11-25",
     "2026-11-26",
+    "2026-11-26",
     "2026-12-02",
     "2026-12-03"
   ],
@@ -18870,7 +18876,18 @@
     "2026-11-27",
     "2026-12-07",
     "2026-12-07",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-11",
+    "2026-12-13",
+    "2026-12-13",
+    "2026-12-13",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-15",
+    "2026-12-15"
   ],
   "rcDetail": [
     {
@@ -19782,6 +19799,13 @@
       "site": "Tana",
       "nom": "RANDRIANOMBANA",
       "prenoms": "Alison"
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "XBD",
+      "site": "Tana",
+      "nom": "FANOMEZANTSOA",
+      "prenoms": "Miray Nilaina"
     }
   ],
   "riDetail": [
@@ -25760,6 +25784,94 @@
       "nom": "RAZAFIALINIRINA",
       "prenoms": "Larissa",
       "constatNq": "Orthographe titre"
+    },
+    {
+      "date": "2026-12-13",
+      "agent": "DHA",
+      "site": "Diégo",
+      "nom": "Bakary",
+      "prenoms": "Fidelys",
+      "constatNq": "Orthographe titre"
+    },
+    {
+      "date": "2026-12-13",
+      "agent": "DBN",
+      "site": "Diégo",
+      "nom": "RANDRIANANTOANDRO",
+      "prenoms": "Marc Olav",
+      "constatNq": "Oubli auteur"
+    },
+    {
+      "date": "2026-12-13",
+      "agent": "DBN",
+      "site": "Diégo",
+      "nom": "RANDRIANANTOANDRO",
+      "prenoms": "Marc Olav",
+      "constatNq": "Orthographe titre"
+    },
+    {
+      "date": "2026-12-13",
+      "agent": "DBN",
+      "site": "Diégo",
+      "nom": "RANDRIANANTOANDRO",
+      "prenoms": "Marc Olav",
+      "constatNq": "Orthographe auteur"
+    },
+    {
+      "date": "2026-12-11",
+      "agent": "DBN",
+      "site": "Diégo",
+      "nom": "RANDRIANANTOANDRO",
+      "prenoms": "Marc Olav",
+      "constatNq": "Mauvais montage"
+    },
+    {
+      "date": "2026-12-11",
+      "agent": "DEA",
+      "site": "Diégo",
+      "nom": "RAJAOFORIAKA",
+      "prenoms": "Faniriantsoa Heriniaina",
+      "constatNq": "Mauvais montage"
+    },
+    {
+      "date": "2026-12-14",
+      "agent": "XXN",
+      "site": "Diégo",
+      "nom": "RAKOTOARISON",
+      "prenoms": "Jean Geraldo",
+      "constatNq": "Mauvais montage"
+    },
+    {
+      "date": "2026-12-14",
+      "agent": "XBE",
+      "site": "Tana",
+      "nom": "RAZAFINDRATSARA",
+      "prenoms": "Soantenaina Andrea",
+      "constatNq": "Orthographe titre"
+    },
+    {
+      "date": "2026-12-15",
+      "agent": "DCE",
+      "site": "Diégo",
+      "nom": "CHAMSIDINE",
+      "prenoms": "Ismael Aly",
+      "constatNq": "Orthographe titre"
+    },
+    {
+      "date": "2026-12-15",
+      "agent": "DCE",
+      "site": "Diégo",
+      "nom": "CHAMSIDINE",
+      "prenoms": "Ismael Aly",
+      "constatNq": "Orthographe titre"
+    },
+    {
+      "date": "2026-12-15",
+      "agent": "DBN",
+      "site": "Diégo",
+      "nom": "RANDRIANANTOANDRO",
+      "prenoms": "Marc Olav",
+      "constatNq": "Orthographe titre"
     }
   ],
   "debut": "2026-11-01",
@@ -25775,5 +25887,5 @@
       "recenses": 24
     }
   ],
-  "ts": 1797233704648
+  "ts": 1797418846756
 }
